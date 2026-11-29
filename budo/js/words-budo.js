@@ -560,7 +560,7 @@ window.WORDS = [
     japanese: "<ruby>鍛<rt>きた</rt>えます</ruby>",
     english: {
       romaji: "kitaemasu",
-      main: "to temper; to train <i>(as in <b><ruby>小<rt>こ</rt>手<rt>て</rt>鍛<rt>きた</rt>え</ruby></b>)</i>",
+      main: "to temper; to train <i>(as in <b>kote kitae</b>)</i>",
       note: "related",
       kanjiBreakdown: [
         ["<ruby>鍛<rt>きた</rt>える</ruby>", "to temper; to train"]
@@ -1487,7 +1487,7 @@ window.WORDS = [
   {
     kanji: "決め",
     kana: "きめ",
-    japanese: "<ruby>決<rt>き</rt>める</ruby>",
+    japanese: "<ruby>決<rt>き</rt>め</ruby>",
     english: {
       romaji: "kime",
       main: "kime",
@@ -1496,6 +1496,156 @@ window.WORDS = [
         ["<ruby>決<rt>き</rt>める</ruby>", "to decide"]
       ],
       source: "リリーと日本語|https://www.youtube.com/watch?v=QrfPj8iSZzE"
+    }
+  },
+  {
+    kanji: "基礎",
+    kana: "きそ",
+    japanese: "<ruby>基<rt>き</rt>礎<rt>そ</rt></ruby>",
+    english: {
+      romaji: "kiso",
+      main: "foundation, basics <i>(as in of a house) (compare with <b>kihon</b>)</i>",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>基<rt>き|もと</rt></ruby>", "base; basic"],
+        ["<ruby>礎<rt>そ</rt></ruby>", "foundation stone"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=nkhbge-mHbM, リリーと日本語|https://www.youtube.com/watch?v=tgRk8UYohX8"
+    }
+  },
+  {
+    kanji: "小手鍛え",
+    kana: "こてきたえ",
+    japanese: "<ruby>小<rt>こ</rt>手<rt>て</rt>鍛<rt>きた</rt>え</ruby>",
+    english: {
+      romaji: "kote kitae",
+      main: "forearm strengthening",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>小<rt>こ</rt>手<rt>て</rt></ruby>", "forearm"],
+        ["<ruby>小<rt>こ|しょう</rt></ruby>", "small", "moreDetail"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"],
+        ["<ruby>鍛<rt>きた</rt>え</ruby>", "tempering"],
+        ["<ruby>鍛<rt>きた</rt>える</ruby>", "to forge; to temper", "moreDetail"]
+      ]
+    }
+  },
+  {
+    kanji: "組み手",
+    kana: "くみて",
+    japanese: "<ruby>組<rt>く</rt>み<rt></rt>手<rt>て</rt></ruby>",
+    english: {
+      romaji: "kumite",
+      main: "sparring",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+    }
+  },
+  {
+    kanji: "虚を突く",
+    kana: "きょをつく",
+    japanese: "<ruby>虚<rt>きょ</rt>を<rt></rt>突<rt>つ</rt>く</ruby>",
+    english: {
+      romaji: "kyootsuku",
+      main: "to catch the opponent off guard",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>虚<rt>きょ</rt></ruby>", "falsehood; unpreparedness"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike"]
+      ]
+    }
+  },
+  {
+    kanji: "級",
+    kana: "きゅう",
+    japanese: "<ruby>級<rt>きゅう</rt></ruby>",
+    english: {
+      romaji: "kyū",
+      main: "junior rank in martial arts, go, shogi, etc.",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>級<rt>きゅう</rt></ruby>", "grade; rank"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "間合い",
+    kana: "まあい",
+    japanese: "<ruby>間<rt>ま</rt>合<rt>あ</rt>い</ruby>",
+    english: {
+      romaji: "maai",
+      main: "distance <i>(between the opponents)</i>",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>間<rt>げん|ま|かん|あいだ</rt></ruby>", "interval; space; between"],
+        ["<ruby>合<rt>あい|ごう|がっ</rt></ruby>", "to join; to match"],
+        ["<ruby>合<rt>あ</rt>う</ruby>", "to join; to match", "moreDetail"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o, リリーと日本語|https://www.youtube.com/watch?v=4EbKOze-gbU, リリーと日本語|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
+    }
+  },
+  {
+    kanji: "前足",
+    kana: "まえあし",
+    japanese: "<ruby>前<rt>まえ</rt>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "mae ashi",
+      main: "front leg/foot",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>前<rt>まえ|ぜん</rt></ruby>", "(in) front"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
+    }
+  },
+  {
+    kanji: "右",
+    kana: "みぎ",
+    japanese: "<ruby>右<rt>みぎ</rt></ruby>",
+    english: {
+      romaji: "migi",
+      main: "right",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>右<rt>みぎ</rt></ruby>", "right"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=A2qija6nsWo, リリーと日本語|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "無心の先",
+    kana: "むしんのせん",
+    japanese: "<ruby>無<rt>む</rt>心<rt>しん</rt>の<rt></rt>先<rt>せん</rt></ruby>",
+    english: {
+      romaji: "mushin no sen",
+      main: "initiative associated with a mind free of any obstructive thought, according to the opponent’s energy/mind",
+      note: "related",
+      kanjiBreakdown: [
+        ["<ruby>無<rt>む</rt>心<rt>しん</rt></ruby>", "no mind/empty mind"],
+        ["<ruby>無<rt>む</rt></ruby>", "nothing", "moreDetail"],
+        ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart", "moreDetail"],
+        ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
+      ]
+    }
+  },
+  {
+    kanji: "斜め",
+    kana: "ななめ",
+    japanese: "<ruby>斜<rt>なな</rt>め</ruby>",
+    english: {
+      romaji: "naname",
+      main: "diagonal <i>(as in <b>naname mae</b>, <b>naname ushiro</b>)</i>",
+      note: "basic terms; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>斜<rt>なな</rt>め</ruby>", "diagonal; slanting; oblique"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss"
     }
   },
   {
