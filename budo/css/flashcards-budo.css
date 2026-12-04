@@ -270,6 +270,9 @@ rt {
   }
 }
 
+.main > b {
+  font-weight: 300;
+}
 .main > i {
   font-style: normal;
   font-weight: 300;
@@ -326,7 +329,7 @@ rt {
 }
 
 .kanjiBreakdown ruby {
-  font-size: 1.6rem;
+  font-size: 2rem;
   line-height: 1.2;
   color: #a2a9ba;
   white-space: nowrap;
