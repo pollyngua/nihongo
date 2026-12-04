@@ -259,8 +259,8 @@ window.WORDS = [
       note: "related",
       kanjiBreakdown: [
         ["<ruby>技<rt>ぎ</rt>術<rt>じゅつ</rt></ruby>", "technique"],
-        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow)", "moreDetail"],
-        ["<ruby>術<rt>じゅつ</rt></ruby>", "technique (broad)", "moreDetail"]
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)", "moreDetail"],
+        ["<ruby>術<rt>じゅつ</rt></ruby>", "technique (broad sense)", "moreDetail"]
       ]
     }
   },
@@ -886,7 +886,7 @@ window.WORDS = [
       note: "related",
       kanjiBreakdown: [
         ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart"],
-        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow)"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"],
         ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"]
       ],
       source: "リリーと日本語|https://www.youtube.com/watch?v=sA_iv_XkAoA"
@@ -1250,7 +1250,7 @@ window.WORDS = [
     english: {
       romaji: "hanmi",
       main: "half-front-facing, to 45°",
-      note: "basic terms",
+      note: "basic terms; anatomy",
       kanjiBreakdown: [
         ["<ruby>半<rt>はん</rt></ruby>", "half"],
         ["<ruby>身<rt>み</rt></ruby>", "one’s body"]
@@ -1523,7 +1523,7 @@ window.WORDS = [
       note: "basic terms",
       kanjiBreakdown: [
         ["<ruby>小<rt>こ</rt>手<rt>て</rt></ruby>", "forearm"],
-        ["<ruby>小<rt>こ|しょう</rt></ruby>", "small", "moreDetail"],
+        ["<ruby>小<rt>こ|しょう</rt></ruby>", "small; minor", "moreDetail"],
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"],
         ["<ruby>鍛<rt>きた</rt>え</ruby>", "tempering"],
         ["<ruby>鍛<rt>きた</rt>える</ruby>", "to forge; to temper", "moreDetail"]
@@ -1646,6 +1646,185 @@ window.WORDS = [
         ["<ruby>斜<rt>なな</rt>め</ruby>", "diagonal; slanting; oblique"]
       ],
       source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss"
+    }
+  },
+  {
+    kanji: "表",
+    kana: "おもて",
+    japanese: "<ruby>表<rt>おもて</rt></ruby>",
+    english: {
+      romaji: "omote",
+      main: "front; outside <i>(opposite of <b>ura</b>: back; reverse)</i>",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>表<rt>おもて</rt></ruby>", "front; outside"]
+      ]
+    }
+  },
+  {
+    kanji: "連続技",
+    kana: "れんぞくわざ",
+    japanese: "<ruby>連<rt>れん</rt>続<rt>ぞく</rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "renzoku waza",
+      main: "continuous techniques/combinations",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>連<rt>れん</rt>続<rt>ぞく</rt></ruby>", "continuation; succession"],
+        ["<ruby>連<rt>れん</rt></ruby>", "series; things strung together", "moreDetail"],
+        ["<ruby>続<rt>つづ</rt>ける</ruby>", "to continue", "moreDetail"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=rcEgq0LanSg, リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g"
+    }
+  },
+  {
+    kanji: "正中線",
+    kana: "せいちゅうせん",
+    japanese: "<ruby>正<rt>せい</rt>中<rt>ちゅう</rt>線<rt>せん</rt></ruby>",
+    english: {
+      romaji: "seichūsen",
+      main: "the imaginary line through the middle of the body from the head to the toes; body axis",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>正<rt>せい|しょう|ただしい</rt></ruby>", "correct"],
+        ["<ruby>中<rt>ちゅう|なか</rt></ruby>", "center; middle; inside"],
+        ["<ruby>線<rt>せん</rt></ruby>", "line"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+    }
+  },
+  {
+    kanji: "正拳",
+    kana: "せいけん",
+    japanese: "<ruby>正<rt>せい</rt>拳<rt>けん</rt></ruby>",
+    english: {
+      romaji: "seiken",
+      main: "front fist",
+      note: "basic terms; anatomy",
+      kanjiBreakdown: [
+        ["<ruby>正<rt>せい|しょう|ただしい</rt></ruby>", "correct"],
+        ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8, リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "先の先",
+    kana: "せんのせん",
+    japanese: "<ruby>先<rt>せん</rt>の<rt></rt>先<rt>せん</rt></ruby>",
+    english: {
+      romaji: "sen no sen",
+      main: "seizing the initiative as the opponent attacks; same as <b>ken no sen</b>",
+      note: "basic terms; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=4EbKOze-gbU"
+    }
+  },
+  {
+    kanji: "先々の先",
+    kana: "せんせんのせん",
+    japanese: "<ruby>先<rt>せん</rt>々<rt>せん</rt>の<rt></rt>先<rt>せん</rt></ruby>",
+    english: {
+      romaji: "sen sen no sen",
+      main: "seizing the initiative on the opponent’s preparation to attack; same as <b>tai tai no sen</b>",
+      note: "basic terms; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=Lud7GCD-2eY"
+    }
+  },
+  {
+    kanji: "試合",
+    kana: "しあい",
+    japanese: "<ruby>試<rt>し</rt>合<rt>あい</rt></ruby>",
+    english: {
+      romaji: "shiai",
+      main: "match; competition",
+      note: "basic terms; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>試<rt>し</rt></ruby>", "test; examination"],
+        ["<ruby>合<rt>あい|ごう|がっ</rt></ruby>", "to join; to match"],
+        ["<ruby>合<rt>あ</rt>う</ruby>", "to join; to match", "moreDetail"]
+      ]
+    }
+  },
+  {
+    kanji: "試合場",
+    kana: "しあいじょう",
+    japanese: "<ruby>試<rt>し</rt>合<rt>あい</rt>場<rt>じょう</rt></ruby>",
+    english: {
+      romaji: "shiaijō",
+      main: "venue; ring",
+      note: "basic terms; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>試<rt>し</rt>合<rt>あい</rt></ruby>", "match; competition"],
+        ["<ruby>試<rt>し</rt></ruby>", "test; examination", "moreDetail"],
+        ["<ruby>合<rt>あい|ごう|がっ</rt></ruby>", "to join; to match", "moreDetail"],
+        ["<ruby>合<rt>あ</rt>う</ruby>", "to join; to match", "moreDetail"],
+        ["<ruby>場<rt>じょう|ば</rt></ruby>", "place"]
+      ]
+    }
+  },
+  {
+    kanji: "小",
+    kana: "しょう",
+    japanese: "<ruby>小<rt>しょう</rt></ruby>",
+    english: {
+      romaji: "shō",
+      main: "small; minor",
+      note: "basic terms; kata",
+      kanjiBreakdown: [
+        ["<ruby>小<rt>こ|しょう</rt></ruby>", "small; minor"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=9doY2sHo6vI"
+    }
+  },
+  {
+    kanji: "初段",
+    kana: "しょだん",
+    japanese: "<ruby>初<rt>しょ</rt>段<rt>だん</rt></ruby>",
+    english: {
+      romaji: "shodan",
+      main: "first/beginner level",
+      note: "basic terms; kata",
+      kanjiBreakdown: [
+        ["<ruby>初<rt>しょ|はじ</rt></ruby>", "first; beginning"],
+        ["<ruby>段<rt>だん</rt></ruby>", "step; level"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=9doY2sHo6vI"
+    }
+  },
+  {
+    kanji: "正面",
+    kana: "しょうめん",
+    japanese: "<ruby>正<rt>しょう</rt>面<rt>めん</rt></ruby>",
+    english: {
+      romaji: "shōmen",
+      main: "front-facing; to the front",
+      note: "basic terms; anatomy",
+      kanjiBreakdown: [
+        ["<ruby>正<rt>せい|しょう|ただしい</rt></ruby>", "correct"],
+        ["<ruby>面<rt>めん</rt></ruby>", "face; mask"]
+      ]
+    }
+  },
+  {
+    kanji: "側面",
+    kana: "そくめん",
+    japanese: "<ruby>側<rt>そく</rt>面<rt>めん</rt></ruby>",
+    english: {
+      romaji: "sokumen",
+      main: "side; lateral",
+      note: "basic terms; anatomy",
+      kanjiBreakdown: [
+        ["<ruby>側<rt>そく</rt></ruby>", "side"],
+        ["<ruby>面<rt>めん</rt></ruby>", "face; mask"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
     }
   },
   {
