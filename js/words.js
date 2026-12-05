@@ -1794,7 +1794,7 @@ window.WORDS = [
   },
   {
     kana: "あつい",
-    english: { main: "hot", note: "i-adjective; JLPT N5" }
+    english: { main: "hot", note: "i-adjective; JLPT N5", example: "<ruby>夜<rt>よる</rt></ruby>は<b>あつくない</b>です (it's not hot at night)" }
   },
   {
     kana: "さむい",
@@ -5141,5 +5141,44 @@ window.WORDS = [
   {
     kana: "グッズ",
     english: { main: "goods; merchandise", note: "noun" }
+  },
+  {
+    kana: "さくら",
+    english: { main: "cherry tree; cherry blossom", note: "noun; JLPT N3" },
+    audio: "cherry-blossom"
+  },
+  {
+    kanji: "四月",
+    kana: "しがつ",
+    japanese: "<ruby>四<rt>し</rt>月<rt>がつ</rt></ruby>",
+    english: { main: "April", note: "noun" },
+    audio: "april"
+  },
+  {
+    kana: "ほっかいどう",
+    english: { main: "Hokkaido <i>(island, prefectural-level administrative unit)</i>", note: "proper noun" }
+  },
+  {
+    // kanji: "咲く/咲きます",
+    kana: "さく/さきます",
+    // japanese: "<ruby>咲<rt>さ</rt>く</ruby>/<ruby>咲<rt>さ</rt>きます</ruby>",
+    english: { main: "to bloom; to blossom", note: "verb (godan, intr.); JLPT N5", example: "<ruby>京<rt>きょう</rt>都<rt>と</rt></ruby>のさくらはもう<b>さきました</b> (the cherry blossoms in kyoto have already bloomed)" },
+    audio: "to-bloom,to-bloom-polite"
+  },
+  {
+    kanji: "夜",
+    kana: "よる",
+    japanese: "<ruby>夜<rt>よる</rt></ruby>",
+    english: { main: "night; evening", note: "noun; adverb; JLPT N5" },
+    audio: "night"
+  },
+  {
+    kana: "すいか",
+    english: { main: "watermelon", note: "noun" },
+    audio: "watermelon"
+  },
+  {
+    kana: "つける/つけます",
+    english: { main: "to turn on <i>(e.g. a light)</i>", note: "verb (ichidan, tr.); JLPT N5", example: "エアコンを<b>つけます</b>か (will you turn on the air conditioner?)" }
   }
 ];
