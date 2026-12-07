@@ -220,6 +220,7 @@ a:focus {
   line-height: 1.2;
   color: #a2a9ba;
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .kanjiBreakdown .en {
