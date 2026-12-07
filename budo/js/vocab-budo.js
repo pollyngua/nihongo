@@ -2,6 +2,8 @@
 const container = document.getElementById("wordList");
 const menu = document.getElementById("filterMenu");
 
+let activeKanjiFilter = null;
+
 // Split Japanese alternatives without splitting inside HTML tags.
 function splitJapaneseAlternatives(html, separator = "|") {
   const parts = [];
@@ -80,6 +82,27 @@ function getCategories(word) {
     .split(";")
     .map(item => item.trim())
     .filter(Boolean);
+}
+
+// Get the kanji text from a ruby element, excluding furigana.
+function getRubyText(ruby) {
+  const clone = ruby.cloneNode(true);
+
+  clone.querySelectorAll("rt").forEach(rt => rt.remove());
+
+  return clone.textContent.trim();
+}
+
+// Get the kanji form of a vocabulary entry.
+function hasKanjiBreakdown(word, searchTerm) {
+  return (word.english.kanjiBreakdown || []).some(([ruby]) => {
+    const temp = document.createElement("div");
+    temp.innerHTML = ruby;
+
+    temp.querySelectorAll("rt").forEach(rt => rt.remove());
+
+    return temp.textContent.trim() === searchTerm;
+  });
 }
 
 // Build the category dropdown.
@@ -264,6 +287,53 @@ function render(list) {
     englishEl.innerHTML = englishHTML;
     entry.appendChild(englishEl);
 
+    // --- kanji search ---
+    englishEl.querySelectorAll(".kanjiBreakdown ruby").forEach(ruby => {
+      ruby.addEventListener("click", () => {
+        const searchTerm = getRubyText(ruby);
+
+        // Clicking the same kanji again clears the search.
+        if (activeKanjiFilter === searchTerm) {
+          activeKanjiFilter = null;
+
+          const temporaryOption = menu.querySelector(
+            'option[value="kanji-search"]'
+          );
+
+          if (temporaryOption) {
+            temporaryOption.remove();
+          }
+
+          render(sortedWords);
+          return;
+        }
+
+        activeKanjiFilter = searchTerm;
+
+        // Remove the previous temporary option, if one exists.
+        const oldOption = menu.querySelector(
+          'option[value="kanji-search"]'
+        );
+
+        if (oldOption) {
+          oldOption.remove();
+        }
+
+        const filteredList = sortedWords.filter(word =>
+          hasKanjiBreakdown(word, searchTerm)
+        );
+
+        const option = document.createElement("option");
+        option.value = "kanji-search";
+        option.textContent = `${searchTerm} [${filteredList.length}]`;
+
+        menu.appendChild(option);
+        menu.value = "kanji-search";
+
+        render(filteredList);
+      });
+    });
+
     container.appendChild(entry);
   });
 }
@@ -298,4 +368,16 @@ const sortedWords = [...window.WORDS].sort((a, b) => {
 updateDropdownCounts();
 render(sortedWords);
 
-menu.addEventListener("change", applyFilter);
+menu.addEventListener("change", () => {
+  activeKanjiFilter = null;
+
+  const temporaryOption = menu.querySelector(
+    'option[value="kanji-search"]'
+  );
+
+  if (temporaryOption) {
+    temporaryOption.remove();
+  }
+
+  applyFilter();
+});

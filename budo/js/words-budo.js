@@ -1235,7 +1235,7 @@ window.WORDS = [
     english: {
       romaji: "go no sen",
       main: "seizing the initiative after the opponent has attacked <i>(same as <b>tai no sen</b>)</i>",
-      note: "basic terms",
+      note: "basic terms; commands, kumite",
       kanjiBreakdown: [
         ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
@@ -1331,8 +1331,9 @@ window.WORDS = [
       note: "basic terms",
       kanjiBreakdown: [
         ["<ruby>自<rt>じ</rt>由<rt>ゆう</rt></ruby>", "freedom"],
-        ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble"],
-        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"]
+        ["<ruby>組<rt>く</rt>み<rt></rt>手<rt>て</rt></ruby>", "sparring"],
+        ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble", "moreDetail"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"]
       ],
       source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
@@ -1430,7 +1431,7 @@ window.WORDS = [
     english: {
       romaji: "ken no sen",
       main: "seizing the initiative as the opponent attacks <i>(same as <b>sen no sen</b>)</i>",
-      note: "basic terms",
+      note: "basic terms; commands, kumite",
       kanjiBreakdown: [
         ["<ruby>懸<rt>けん</rt></ruby>", "with utmost effort"],
         ["<ruby>懸<rt>けん</rt>命<rt>めい</rt></ruby>", "eager; strenuous", "moreDetail"],
@@ -1828,13 +1829,320 @@ window.WORDS = [
     }
   },
   {
+    kanji: "その場の形",
+    kana: "そのばのかた",
+    japanese: "<ruby>その<rt></rt>場<rt>ば</rt>の<rt></rt>形<rt>かた</rt></ruby>",
+    english: {
+      romaji: "sonoba no kata",
+      main: "kata on the spot <i>(in a small space)</i>",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>その<rt></rt>場<rt>ば</rt></ruby>", "on the spot"],
+        ["<ruby>場<rt>じょう|ば</rt></ruby>", "place", "moreDetail"],
+        ["<ruby>形<rt>かた</rt></ruby>", "shape; form"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=RA3aYP0cUdk"
+    }
+  },
+  {
+    kanji: "その場の稽古",
+    kana: "そのばのけいこ",
+    japanese: "<ruby>その<rt></rt>場<rt>ば</rt>の<rt></rt>稽<rt>けい</rt>古<rt>こ</rt></ruby>",
+    english: {
+      romaji: "sonoba no keiko/sonoba geiko",
+      main: "practice on the spot <i>(compare with <b>idō geiko</b>)</i>",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>その<rt></rt>場<rt>ば</rt></ruby>", "on the spot"],
+        ["<ruby>場<rt>じょう|ば</rt></ruby>", "place", "moreDetail"],
+        ["<ruby>稽<rt>けい</rt>古<rt>こ</rt></ruby>", "practice"],
+        ["<ruby>稽<rt>かんが</rt>える</ruby>", "to think over", "moreDetail"],
+        ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=tgRk8UYohX8"
+    }
+  },
+  {
+    kanji: "立ち方",
+    kana: "たちかた",
+    japanese: "<ruby>立<rt>た</rt>ち<rt></rt>方<rt>かた</rt></ruby>",
+    english: {
+      romaji: "tachi kata",
+      main: "the way to stand",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"],
+        ["<ruby>方<rt>かた</rt></ruby>", "direction; way"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "待の先",
+    kana: "たいのせん",
+    japanese: "<ruby>待<rt>たい</rt>の<rt></rt>先<rt>せん</rt></ruby>",
+    english: {
+      romaji: "tai no sen",
+      main: "seizing the initiative after the opponent has attacked; same as <b>go no sen</b>",
+      note: "basic terms; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>待<rt>ま</rt>つ</ruby>", "to wait"],
+        ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=L17SWSFQL4k"
+    }
+  },
+  {
+    kanji: "体さばき",
+    kana: "たいさばき",
+    japanese: "<ruby>体<rt>たい</rt>さばき</ruby>",
+    english: {
+      romaji: "tai sabaki",
+      main: "evading using body movement",
+      note: "basic terms; techniques",
+      kanjiBreakdown: [
+        ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"],
+        ["<ruby>さばき</ruby>", "handling; -﻿work"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0, リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "対々の先",
+    kana: "たいたいのせん",
+    japanese: "<ruby>対<rt>たい</rt>々<rt>たい</rt>の<rt></rt>先<rt>せん</rt></ruby>",
+    english: {
+      romaji: "tai tai no sen",
+      main: "seizing the initiative on the opponent’s preparation to attack; same as <b>sen sen no sen</b>",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>対<rt>たい</rt></ruby>", "equal; even"],
+        ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=Lud7GCD-2eY"
+    }
+  },
+  {
+    kanji: "体軸",
+    kana: "たいじく",
+    japanese: "<ruby>体<rt>たい</rt>軸<rt>じく</rt></ruby>",
+    english: {
+      romaji: "taijiku",
+      main: "body axis",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"],
+        ["<ruby>軸<rt>じく</rt></ruby>", "axis"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+    }
+  },
+  {
+    kanji: "縦",
+    kana: "たて",
+    japanese: "<ruby>縦<rt>たて</rt></ruby>",
+    english: {
+      romaji: "tate",
+      main: "vertical(ly)",
+      note: "basic terms; techniques; anatomy",
+      kanjiBreakdown: [
+        ["<ruby>縦<rt>たて</rt></ruby>", "vertical"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "得意技",
+    kana: "とくいわざ",
+    japanese: "<ruby>得<rt>とく</rt>意<rt>い</rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "tokui waza",
+      main: "favorite technique/special skill/thing you do well",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>得<rt>とく</rt>意<rt>い</rt></ruby>", "one’s strong point/specialty"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+    }
+  },
+  {
+    kanji: "突き技",
+    kana: "つきわざ",
+    japanese: "<ruby>突<rt>つ</rt>き<rt></rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "tsuki waza",
+      main: "punching techniques",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+    }
+  },
+  {
+    kanji: "受け技",
+    kana: "うけわざ",
+    japanese: "<ruby>受<rt>う</rt>け<rt></rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "uke waza",
+      main: "blocking/receiving techniques",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+    }
+  },
+  {
+    kanji: "運足",
+    kana: "うんそく",
+    japanese: "<ruby>運<rt>うん</rt>足<rt>そく</rt></ruby>",
+    english: {
+      romaji: "unsoku",
+      main: "footwork",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>運<rt>うん|はこ</rt></ruby>", "to carry"],
+        ["<ruby>運<rt>はこ</rt>ぶ</ruby>", "to carry", "moreDetail"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=icIKgtD9KPs"
+    }
+  },
+  {
+    kanji: "裏",
+    kana: "うら",
+    japanese: "<ruby>裏<rt>うら</rt></ruby>",
+    english: {
+      romaji: "ura",
+      main: "back; reverse <i>(opposite of <b>omote</b>: front; outside)</i>",
+      note: "basic terms; techniques; anatomy",
+      kanjiBreakdown: [
+        ["<ruby>裏<rt>うら</rt></ruby>", "back; reverse"]
+      ]
+    }
+  },
+  {
+    kanji: "後ろ足",
+    kana: "うしろあし",
+    japanese: "<ruby>後<rt>うし</rt>ろ<rt></rt>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "ushiro ashi",
+      main: "back leg",
+      note: "basic terms; anatomy",
+      kanjiBreakdown: [
+        ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=icIKgtD9KPs, リリーと日本語|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
+    }
+  },
+
+  {
+    kanji: "技",
+    kana: "わざ",
+    japanese: "<ruby>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "waza",
+      main: "technique",
+      note: "basic terms",
+      kanjiBreakdown: [
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+    }
+  },
+  {
+    kanji: "約束組み手",
+    kana: "やくそくくみて",
+    japanese: "<ruby>約<rt>やく</rt>束<rt>そく</rt>組<rt>く</rt>み<rt></rt>手<rt>て</rt></ruby>",
+    english: {
+      romaji: "yakusoku kumite",
+      main: "pre-arranged sparring",
+      note: "basic terms; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>約<rt>やく</rt>束<rt>そく</rt></ruby>", "promise; deal"],
+        ["<ruby>組<rt>く</rt>み<rt></rt>手<rt>て</rt></ruby>", "sparring"],
+        ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble", "moreDetail"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+    }
+  },
+  {
+    kanji: "上げ受け",
+    kana: "あげうけ",
+    japanese: "<ruby>上<rt>あ</rt>げ<rt></rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "age uke",
+      main: "upper/rising block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>上<rt>じょう|うえ|あ</rt></ruby>", "upper; above"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+    }
+  },
+  {
+    kanji: "上げ突き",
+    kana: "あげづき",
+    japanese: "<ruby>上<rt>あ</rt>げ<rt></rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "age zuki",
+      main: "rising punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>上<rt>じょう|うえ|あ</rt></ruby>", "upper; above"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "足払い",
+    kana: "あしばらい",
+    japanese: "<ruby>足<rt>あし</rt>払<rt>ばら</rt>い</ruby>",
+    english: {
+      romaji: "ashi barai",
+      main: "leg sweep",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>払<rt>はら</rt>う</ruby>", "to sweep; to pay"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "歩み足",
+    kana: "あゆみあし",
+    japanese: "<ruby>歩<rt>あゆ</rt>み<rt></rt>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "ayumi ashi",
+      main: "forward step <i>(like walking, except same-side arm moves with the leg; not used in <b>kumite</b>; not used in <b>shōtōkan</b>)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>歩<rt>あゆ</rt>む</ruby>", "to walk"],
+        ["<ruby>歩<rt>ほ</rt></ruby>", "step", "moreDetail"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g"
+    }
+  },
+  {
     kanji: "",
     kana: "",
     japanese: "<ruby></ruby>",
     english: {
       romaji: "",
       main: "",
-      note: "basic terms",
+      note: "techniques",
       kanjiBreakdown: [
         ["<ruby><rt></rt></ruby>", ""],
         ["<ruby><rt></rt></ruby>", ""],
