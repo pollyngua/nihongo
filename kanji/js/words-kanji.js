@@ -3327,5 +3327,22 @@ window.WORDS = [
       trans: "to put back"
     }
     ]
+  },
+  {
+    kanji: "暗",
+    kana: "くら、くれ、アン",
+    english: "darkness, disappear, shade, informal, grow dark, be blinded",
+    note: "JLPT N3",
+    parts: "radical: <b>日</b> (sun, day)",
+    examples: [
+    {
+      word: "<ruby><b>暗</b><rt><b>くら</b></rt>い</ruby>",
+      trans: "dark"
+    },
+    {
+      word: "<ruby><b>暗</b><rt><b>あん</b></rt>記<rt>き</rt></ruby>",
+      trans: "memorization"
+    }
+    ]
   }
 ];
