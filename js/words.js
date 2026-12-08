@@ -5180,5 +5180,35 @@ window.WORDS = [
   {
     kana: "つける/つけます",
     english: { main: "to turn on <i>(e.g. a light)</i>", note: "verb (ichidan, tr.); JLPT N5", example: "エアコンを<b>つけます</b>か (will you turn on the air conditioner?)" }
+  },
+  {
+    kana: "さつまいも",
+    english: { main: "sweet potato", note: "noun" },
+    audio: "sweet-potato"
+  },
+  {
+    kana: "だんぼう",
+    english: { main: "(indoor) heating", note: "noun; verb (suru, tr.); JLPT N4" },
+    audio: "indoor-heating"
+  },
+  {
+    kana: "スケート",
+    english: { main: "skating <i>(esp. ice)</i>", note: "noun; verb (suru); JLPT N3" }
+  },
+  {
+    kana: "なべ",
+    english: { main: "stew; hot pot", note: "noun; JLPT N3", example: "とうふの<b>なべ</b>はすきですか (do you like tofu hot pot?)" }
+  },
+  {
+    kanji: "一月",
+    kana: "いちがつ",
+    japanese: "<ruby>一<rt>いち</rt>月<rt>がつ</rt></ruby>",
+    english: { main: "January", note: "noun" }
+  },
+  {
+    kanji: "暗い",
+    kana: "くらい",
+    japanese: "<ruby>暗<rt>くら</rt>い</ruby>",
+    english: { main: "dark", note: "i-adjective; JLPT N5" }
   }
 ];
