@@ -1384,14 +1384,14 @@ window.WORDS = [
   },
   {
     kanji: "構え",
-    kana: "がまえ",
-    japanese: "<ruby>構<rt>がま</rt>え</ruby>",
+    kana: "かまえ",
+    japanese: "<ruby>構<rt>かま</rt>え</ruby>",
     english: {
       romaji: "kamae",
       main: "posture; position",
       note: "basic terms",
       kanjiBreakdown: [
-        ["<ruby>構<rt>がま</rt>え</ruby>", "posture"],
+        ["<ruby>構<rt>かま</rt>え</ruby>", "posture"],
         ["<ruby>構<rt>かま</rt>える</ruby>", "to adopt a posture", "moreDetail"]
       ]
     }
@@ -2110,7 +2110,7 @@ window.WORDS = [
     japanese: "<ruby>足<rt>あし</rt>払<rt>ばら</rt>い</ruby>",
     english: {
       romaji: "ashi barai",
-      main: "leg sweep",
+      main: "foot sweep",
       note: "techniques",
       kanjiBreakdown: [
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
@@ -2133,6 +2133,311 @@ window.WORDS = [
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
       source: "リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g"
+    }
+  },
+  {
+    kanji: "拇指拳",
+    kana: "ぼしけん",
+    japanese: "<ruby>拇<rt>ぼ</rt>指<rt>し</rt>拳<rt>けん</rt></ruby>",
+    english: {
+      romaji: "boshiken",
+      main: "thumb-knuckle fist <i>(thumb extended and pressed against the top of the fist; striking with the knuckle of the thumb)</i>",
+      note: "techniques; anatomy",
+      kanjiBreakdown: [
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"],
+        ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=p8xRZ9G_uFE"
+    }
+  },
+  {
+    kanji: "直突き",
+    kana: "ちょくづき",
+    japanese: "<ruby>直<rt>ちょく</rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "choku zuki",
+      main: "straight punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>直<rt>ちょく</rt></ruby>", "direct"],
+        ["<ruby>直<rt>なお</rt>る</ruby>", "to return to normal", "moreDetail"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "出足払い",
+    kana: "であしばらい",
+    japanese: "<ruby>出<rt>で</rt>足<rt>あし</rt>払<rt>ばら</rt>い</ruby>",
+    english: {
+      romaji: "deashi barai",
+      main: "advancing foot sweep",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>出<rt>で</rt>る</ruby>", "to come out; to move forward"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>払<rt>はら</rt>う</ruby>", "to sweep; to pay"]
+      ]
+    }
+  },
+  {
+    kanji: "猿臂打ち",
+    kana: "えんぴうち",
+    japanese: "<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "enpi uchi",
+      main: "elbow strike <i>(karate term)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "縦猿臂打ち",
+    kana: "たてえんぴうち",
+    japanese: "<ruby>縦<rt>たて</rt>猿<rt>えん</rt>臂<rt>ぴ</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "tate enpi uchi",
+      main: "rising elbow strike",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>縦<rt>たて</rt></ruby>", "vertical"],
+        ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "横猿臂打ち",
+    kana: "よこえんぴうち",
+    japanese: "<ruby>横<rt>よこ</rt>猿<rt>えん</rt>臂<rt>ぴ</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "yoko enpi uchi",
+      main: "lateral elbow strike",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>横<rt>よこ</rt></ruby>", "horizontal; side-"],
+        ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "後ろ猿臂打ち",
+    kana: "うしろえんぴうち",
+    japanese: "<ruby>後<rt>うし</rt>ろ<rt></rt>猿<rt>えん</rt>臂<rt>ぴ</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "ushiro enpi uchi",
+      main: "back elbow strike",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
+        ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "落とし猿臂打ち",
+    kana: "おとしえんぴうち",
+    japanese: "<ruby>落<rt>お</rt>とし<rt></rt>猿<rt>えん</rt>臂<rt>ぴ</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "otoshi enpi uchi",
+      main: "drop elbow strike",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>落<rt>お</rt>とす</ruby>", "to drop"],
+        ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "回し猿臂打ち",
+    kana: "まわしえんぴうち",
+    japanese: "<ruby>回<rt>まわ</rt>し<rt></rt>猿<rt>えん</rt>臂<rt>ぴ</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "mawashi enpi uchi",
+      main: "crescent elbow strike",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>回<rt>まわ</rt>す</ruby>", "to turn (tr.)"],
+        ["<ruby>回<rt>まわ</rt>る</ruby>", "to turn (intr.)"],
+        ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "不動立ち",
+    kana: "ふどうだち",
+    japanese: "<ruby>不<rt>ふ</rt>動<rt>どう</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "fudō dachi",
+      main: "immovable stance <i>(a.k.a. <b>sōchin dachi</b>)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>不<rt>ふ</rt></ruby>", "opposite"],
+        ["<ruby>動<rt>どう</rt></ruby>", "move"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag, https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "壮鎮立ち",
+    kana: "そうちんだち",
+    japanese: "<ruby>壮<rt>そう</rt>鎮<rt>ちん</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "sōchin dachi",
+      main: "tranquil force stance <i>(a.k.a. <b>fudō dachi</b>)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>壮<rt>そう</rt></ruby>", "robust; grand"],
+        ["<ruby>鎮<rt>しず</rt>める</ruby>", "to quiet (tr.)"],
+        ["<ruby>鎮<rt>しず</rt>まる</ruby>", "to quiet down (intr.)"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag, https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "踏み足",
+    kana: "ふみあし",
+    japanese: "<ruby>踏<rt>ふ</rt>み<rt></rt>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "fumi ashi",
+      main: "stepping",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>踏<rt>ふ</rt>む</ruby>", "to step on"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=icIKgtD9KPs, https://youtu.be/sw2IdSatS8w?t=1033&si=0sMf5J7SWai477PI"
+    }
+  },
+  {
+    kanji: "踏み込み蹴り",
+    kana: "ふみこみげり",
+    japanese: "<ruby>踏<rt>ふ</rt>み<rt></rt>込<rt>こ</rt>み<rt></rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "fumikomi geri",
+      main: "stomping kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>踏<rt>ふ</rt>み<rt></rt>込<rt>こ</rt>み</ruby>", "stepping into; breaking into"],
+        ["<ruby>踏<rt>ふ</rt>む</ruby>", "to step on", "moreDetail"],
+        ["<ruby>込<rt>こ</rt>む</ruby>", "to go into", "moreDetail"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "下段払い",
+    kana: "げだんばらい",
+    japanese: "<ruby>下<rt>げ</rt>段<rt>だん</rt>払<rt>ばら</rt>い</ruby>",
+    english: {
+      romaji: "gedan barai",
+      main: "lower sweeping block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>下<rt>げ|か|した</rt></ruby>", "lower; below"],
+        ["<ruby>段<rt>だん</rt></ruby>", "step; level"],
+        ["<ruby>払<rt>はら</rt>う</ruby>", "to sweep; to pay"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+    }
+  },
+  {
+    kanji: "逆突き",
+    kana: "ぎゃくづき",
+    japanese: "<ruby>逆<rt>ぎゃく</rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "gyaku zuki",
+      main: "reverse punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>逆<rt>ぎゃく</rt></ruby>", "reverse; opposite"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+    }
+  },
+  {
+    kanji: "八字立ち",
+    kana: "はちじだち",
+    japanese: "<ruby>八<rt>はち</rt>字<rt>じ</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "hachiji dachi",
+      main: "natural/open-leg/ready stance <i>(also <b>soto-</b> & <b>uchi hachiji dachi</b>: feet pointed out or in)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>八<rt>はち</rt></ruby>", "8"],
+        ["<ruby>字<rt>じ</rt></ruby>", "letter; kanji"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "背手受け",
+    kana: "はいしゅうけ",
+    japanese: "<ruby>背<rt>はい</rt>手<rt>しゅ</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "haishu uke",
+      main: "backhand block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>背<rt>はい|せ</rt></ruby>", "back"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "背刀打ち",
+    kana: "はいとううち",
+    japanese: "<ruby>背<rt>はい</rt>刀<rt>とう</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "haitō uchi",
+      main: "ridge hand/reverse knife hand (on the thumb side)",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>背<rt>はい|せ</rt></ruby>", "back"],
+        ["<ruby>刀<rt>とう|かたな</rt></ruby>", "knife; sword"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8, リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "背腕受け",
+    kana: "はいわんうけ",
+    japanese: "<ruby>背<rt>はい</rt>腕<rt>わん</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "haiwan uke",
+      main: "square side block <i>(<b>heian nidan</b> & <b>yondan</b>)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>背<rt>はい|せ</rt></ruby>", "back"],
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
