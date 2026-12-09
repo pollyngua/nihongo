@@ -5210,5 +5210,24 @@ window.WORDS = [
     kana: "くらい",
     japanese: "<ruby>暗<rt>くら</rt>い</ruby>",
     english: { main: "dark", note: "i-adjective; JLPT N5" }
+  },
+  {
+    kana: "スノボ",
+    english: { main: "snowboard; snowboarding", note: "noun" }
+  },
+  {
+    kana: "みかん",
+    english: { main: "mandarin orange <i>(esp. <b>satsuma</b>)</i>", note: "noun" },
+    audio: "mandarin-satsuma"
+  },
+  {
+    kana: "スキー",
+    english: { main: "<i>1.</i> skiing; <i>2.</i> ski; skis", note: "noun; JLPT N3" }
+  },
+  {
+    kanji: "二月",
+    kana: "にがつ",
+    japanese: "<ruby>二<rt>に</rt>月<rt>がつ</rt></ruby>",
+    english: { main: "February", note: "noun" }
   }
 ];
