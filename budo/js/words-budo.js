@@ -1345,7 +1345,7 @@ window.WORDS = [
     english: {
       romaji: "jiku ashi",
       main: "pivot leg",
-      note: "basic terms",
+      note: "basic terms; anatomy",
       kanjiBreakdown: [
         ["<ruby>軸<rt>じく</rt></ruby>", "axis"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
@@ -2126,7 +2126,7 @@ window.WORDS = [
     english: {
       romaji: "ayumi ashi",
       main: "forward step <i>(like walking, except same-side arm moves with the leg; not used in <b>kumite</b>; not used in <b>shōtōkan</b>)</i>",
-      note: "techniques",
+      note: "techniques; unsoku",
       kanjiBreakdown: [
         ["<ruby>歩<rt>あゆ</rt>む</ruby>", "to walk"],
         ["<ruby>歩<rt>ほ</rt></ruby>", "step", "moreDetail"],
@@ -2319,7 +2319,7 @@ window.WORDS = [
     english: {
       romaji: "fumi ashi",
       main: "stepping",
-      note: "techniques",
+      note: "techniques; unsoku",
       kanjiBreakdown: [
         ["<ruby>踏<rt>ふ</rt>む</ruby>", "to step on"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
@@ -2438,6 +2438,162 @@ window.WORDS = [
         ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
       ],
       source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+    }
+  },
+  {
+    kanji: "半月立ち",
+    kana: "はんげつだち",
+    japanese: "<ruby>半<rt>はん</rt>月<rt>げつ</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "hangetsu dachi",
+      main: "half-moon stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>半<rt>はん</rt></ruby>", "half"],
+        ["<ruby>月<rt>つき|げつ</rt></ruby>", "moon"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "平行立ち",
+    kana: "へいこうだち",
+    japanese: "<ruby>平<rt>へい</rt>行<rt>こう</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "heikō dachi",
+      main: "parallel stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>平<rt>へい</rt></ruby>", "even; peace"],
+        ["<ruby>行<rt>こう</rt></ruby>", "going; line"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "閉足立ち",
+    kana: "へいそくだち",
+    japanese: "<ruby>閉<rt>へい</rt>足<rt>そく</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "heisoku dachi",
+      main: "closed foot stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>閉<rt>へい|とじ|し</rt></ruby>", "to close"],
+        ["<ruby>閉<rt>と</rt>じる</ruby>", "to close; to shut", "moreDetail"],
+        ["<ruby>閉<rt>し</rt>める</ruby>", "to close; to shut", "moreDetail"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "肘払い",
+    kana: "ひじばらい",
+    japanese: "<ruby>肘<rt>ひじ</rt>払<rt>ばら</rt>い</ruby>",
+    english: {
+      romaji: "hiji barai",
+      main: "elbow sweep(ing block)",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>肘<rt>ひじ</rt></ruby>", "elbow"],
+        ["<ruby>払<rt>はら</rt>う</ruby>", "to sweep; to pay"]
+      ],
+      source: "https://www.youtube.com/watch?v=nTZznpXByYg"
+    }
+  },
+  {
+    kanji: "引き込み",
+    kana: "ひき",
+    japanese: "<ruby>引<rt>ひ</rt>き<rt></rt>込<rt>こ</rt>み</ruby>",
+    english: {
+      romaji: "hiki komi",
+      main: "<a href='https://youtu.be/29B6h2yFFY0?si=x0-ND8-WMDp10PKu'>switching</a> <a href='https://youtu.be/OHYHgiI-_jA?si=coiDSZiFgnustJRu&t=320'>legs</a> to bait the opponent to come closer (<b>kumite</b>) (in judo, <b>hikikomi gaeshi</b>, sacrifice throw)",
+      note: "techniques; unsoku",
+      kanjiBreakdown: [
+        ["<ruby>引<rt>ひ</rt>く</ruby>", "to pull"],
+        ["<ruby>込<rt>こ</rt>む</ruby>", "to go into"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=RA3aYP0cUdk"
+    }
+  },
+  {
+    kanji: "膝蹴り",
+    kana: "ひざげり",
+    japanese: "<ruby>膝<rt>ひざ</rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "hiza geri",
+      main: "knee kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>膝<rt>ひざ</rt></ruby>", "knee"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "一本拳",
+    kana: "いっぽんけん",
+    japanese: "<ruby>一<rt>いっ</rt>本<rt>ぽん</rt>拳<rt>けん</rt></ruby>",
+    english: {
+      romaji: "ippon ken",
+      main: "one-knuckle fist",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>一<rt>いっ</rt>本<rt>ぽん</rt></ruby>", "1"],
+        ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8, リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "十字受け",
+    kana: "じゅうじうけ",
+    japanese: "<ruby>十<rt>じゅう</rt>字<rt>じ</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "jūji uke",
+      main: "cross block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>十<rt>じゅう|じっ</rt></ruby>", "10"],
+        ["<ruby>字<rt>じ</rt></ruby>", "letter; kanji"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "角受け",
+    kana: "かどうけ",
+    japanese: "<ruby>角<rt>かど</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "kado uke",
+      main: "corner block <i>(<b>heian nidan</b> first block)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>角<rt>かど</rt></ruby>", "corner; edge"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "リリーと日本語|https://www.youtube.com/watch?v=nTZznpXByYg"
+    }
+  },
+  {
+    kanji: "鉤突き",
+    kana: "かぎづき",
+    japanese: "<ruby>鉤<rt>かぎ</rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "kagi zuki",
+      main: "hook punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>鉤<rt>かぎ</rt></ruby>", "hook"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ]
     }
   },
   {
