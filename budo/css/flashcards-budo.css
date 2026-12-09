@@ -336,7 +336,7 @@ rt {
 }
 
 .kanjiBreakdown .en {
-  max-width: 8rem;
+  max-width: 10rem;
   font-family: 'BIZ UDPMincho', serif;
   font-size: 1rem;
   line-height: 1.2;
