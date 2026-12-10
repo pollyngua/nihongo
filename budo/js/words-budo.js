@@ -13,7 +13,7 @@ window.WORDS = [
         ["<ruby>気<rt>き</rt></ruby>", "spirit"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o, リリーと日本語|https://www.youtube.com/watch?v=--wYk4QYuys"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o, japanese with lily|https://www.youtube.com/watch?v=--wYk4QYuys"
     }
   },
   {
@@ -27,7 +27,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>赤<rt>あか</rt></ruby>", "red"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=rcEgq0LanSg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=rcEgq0LanSg"
     }
   },
   {
@@ -70,7 +70,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>棒<rt>ぼう</rt></ruby>", "rod; stick"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
     }
   },
   {
@@ -85,7 +85,7 @@ window.WORDS = [
         ["<ruby>武<rt>ぶ</rt></ruby>", "warrior"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=kEa7zgqysks"
+      source: "japanese with lily|https://www.youtube.com/watch?v=kEa7zgqysks"
     }
   },
   {
@@ -100,7 +100,7 @@ window.WORDS = [
         ["<ruby>武<rt>ぶ</rt></ruby>", "warrior"],
         ["<ruby>芸<rt>げい</rt></ruby>", "technique"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=kEa7zgqysks"
+      source: "japanese with lily|https://www.youtube.com/watch?v=kEa7zgqysks"
     }
   },
   {
@@ -115,7 +115,7 @@ window.WORDS = [
         ["<ruby>武<rt>ぶ</rt></ruby>", "warrior"],
         ["<ruby>術<rt>じゅつ</rt></ruby>", "technique"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=kEa7zgqysks"
+      source: "japanese with lily|https://www.youtube.com/watch?v=kEa7zgqysks"
     }
   },
   {
@@ -131,7 +131,7 @@ window.WORDS = [
         ["<ruby>士<rt>し</rt></ruby>", "knight; man"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=HexrazvrNEE, リリーと日本語|https://www.youtube.com/watch?v=kEa7zgqysks"
+      source: "japanese with lily|https://www.youtube.com/watch?v=HexrazvrNEE, japanese with lily|https://www.youtube.com/watch?v=kEa7zgqysks"
     }
   },
   {
@@ -147,7 +147,7 @@ window.WORDS = [
         ["<ruby>弟<rt>で|おとうと</rt></ruby>", "younger brother", "moreDetail"],
         ["<ruby>子<rt>し|こ</rt></ruby>", "child", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9Chbe3mZcNI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9Chbe3mZcNI"
     }
   },
   {
@@ -164,7 +164,7 @@ window.WORDS = [
         ["<ruby>着<rt>き</rt>る</ruby>", "to wear", "moreDetail"],
         ["<ruby>着<rt>つ</rt>く</ruby>", "to arrive", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -179,7 +179,7 @@ window.WORDS = [
         ["<ruby>同<rt>どう</rt></ruby>", "the same"],
         ["<ruby>輩<rt>はい|ぱい</rt></ruby>", "group"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -194,7 +194,7 @@ window.WORDS = [
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"],
         ["<ruby>場<rt>じょう|ば</rt></ruby>", "place"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=EMhyxPqAiyg, リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY, リリーと日本語|https://www.youtube.com/watch?v=VZZGVOBvkdg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=EMhyxPqAiyg, japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY, japanese with lily|https://www.youtube.com/watch?v=VZZGVOBvkdg"
     }
   },
   {
@@ -211,7 +211,7 @@ window.WORDS = [
         ["<ruby>動<rt>どう</rt></ruby>", "move", "moreDetail"],
         ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -229,7 +229,7 @@ window.WORDS = [
         ["<ruby>呼<rt>よ</rt>ぶ</ruby>", "to call out", "moreDetail"],
         ["<ruby>吸<rt>す</rt>う</ruby>", "to inhale", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=SiHMA2TyPjE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=SiHMA2TyPjE"
     },
     audio: "abdominal-breathing"
   },
@@ -246,7 +246,7 @@ window.WORDS = [
         ["<ruby>合<rt>あ</rt>う</ruby>", "to join; to match", "moreDetail"],
         ["<ruby>宿<rt>しゅく</rt></ruby>", "inn; lodge"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=p8xRZ9G_uFE, リリーと日本語|https://www.youtube.com/watch?v=L0-fAF9Kxy0"
+      source: "japanese with lily|https://www.youtube.com/watch?v=p8xRZ9G_uFE, japanese with lily|https://www.youtube.com/watch?v=L0-fAF9Kxy0"
     }
   },
   {
@@ -276,7 +276,7 @@ window.WORDS = [
         ["<ruby>半<rt>はん</rt></ruby>", "half"],
         ["<ruby>棒<rt>ぼう</rt></ruby>", "rod; stick"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss"
+      source: "japanese with lily|https://www.youtube.com/watch?v=f33galIGdss"
     }
   },
   {
@@ -292,7 +292,7 @@ window.WORDS = [
         ["<ruby>吹<rt>ぶき</rt></ruby>", "to blow"],
         ["<ruby>吹<rt>ふ</rt>く</ruby>", "to blow", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=SiHMA2TyPjE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=SiHMA2TyPjE"
     }
   },
   {
@@ -306,7 +306,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>息<rt>い|いき|そく</rt></ruby>", "breath"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=d-BCXGas6Yw"
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw"
     }
   },
   {
@@ -321,7 +321,7 @@ window.WORDS = [
         ["<ruby>柔<rt>じゅう|やわらかい</rt></ruby>", "soft; flexible"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o, リリーと日本語|https://www.youtube.com/watch?v=--wYk4QYuys, リリーと日本語|https://www.youtube.com/watch?v=zsfDkp-nsV4"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o, japanese with lily|https://www.youtube.com/watch?v=--wYk4QYuys, japanese with lily|https://www.youtube.com/watch?v=zsfDkp-nsV4"
     }
   },
   {
@@ -338,7 +338,7 @@ window.WORDS = [
         ["<ruby>体<rt>たい|からだ</rt></ruby>", "body", "moreDetail"],
         ["<ruby>操<rt>あやつ</rt>る</ruby>", "to manipulate", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=BtI8ReLcSEg, リリーと日本語|https://www.youtube.com/watch?v=JyknKhmu0Y8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=BtI8ReLcSEg, japanese with lily|https://www.youtube.com/watch?v=JyknKhmu0Y8"
     }
   },
   {
@@ -354,7 +354,7 @@ window.WORDS = [
         ["<ruby>重<rt>じゅう|おもい</rt></ruby>", "heavy", "moreDetail"],
         ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=nkhbge-mHbM, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -373,7 +373,7 @@ window.WORDS = [
         ["<ruby>移<rt>うつ</rt>す</ruby>", "to transfer", "moreDetail"],
         ["<ruby>動<rt>うご</rt>く</ruby>", "to move", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=d-BCXGas6Yw, リリーと日本語|https://www.youtube.com/watch?v=nkhbge-mHbM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw, japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM"
     }
   },
   {
@@ -388,7 +388,7 @@ window.WORDS = [
         ["<ruby>華<rt>か|はな</rt></ruby>", "flower"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o"
     }
   },
   {
@@ -405,7 +405,7 @@ window.WORDS = [
         ["<ruby>稽<rt>かんが</rt>える</ruby>", "to think over", "moreDetail"],
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=BtI8ReLcSEg, リリーと日本語|https://www.youtube.com/watch?v=vr8I3dQ0NWU"
+      source: "japanese with lily|https://www.youtube.com/watch?v=BtI8ReLcSEg, japanese with lily|https://www.youtube.com/watch?v=vr8I3dQ0NWU"
     }
   },
   {
@@ -421,7 +421,7 @@ window.WORDS = [
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE, リリーと日本語|https://www.youtube.com/watch?v=--wYk4QYuys"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE, japanese with lily|https://www.youtube.com/watch?v=--wYk4QYuys"
     }
   },
   {
@@ -439,7 +439,7 @@ window.WORDS = [
         ["<ruby>着<rt>き</rt>る</ruby>", "to wear", "moreDetail"],
         ["<ruby>着<rt>つ</rt>く</ruby>", "to arrive", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -455,7 +455,7 @@ window.WORDS = [
         ["<ruby>稽<rt>かんが</rt>える</ruby>", "to think over", "moreDetail"],
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=BtI8ReLcSEg, リリーと日本語|https://www.youtube.com/watch?v=vr8I3dQ0NWU"
+      source: "japanese with lily|https://www.youtube.com/watch?v=BtI8ReLcSEg, japanese with lily|https://www.youtube.com/watch?v=vr8I3dQ0NWU"
     }
   },
   {
@@ -472,7 +472,7 @@ window.WORDS = [
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"],
         ["<ruby>始<rt>はじ</rt>める</ruby>", "to begin"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=vr8I3dQ0NWU, リリーと日本語|https://www.youtube.com/watch?v=rnEuPU5p89w, リリーと日本語|https://www.youtube.com/watch?v=ZhM2oYuHycs"
+      source: "japanese with lily|https://www.youtube.com/watch?v=vr8I3dQ0NWU, japanese with lily|https://www.youtube.com/watch?v=rnEuPU5p89w, japanese with lily|https://www.youtube.com/watch?v=ZhM2oYuHycs"
     }
   },
   {
@@ -489,7 +489,7 @@ window.WORDS = [
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"],
         ["<ruby>納<rt>おさ</rt>める</ruby>", "to conclude"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=vr8I3dQ0NWU, リリーと日本語|https://www.youtube.com/watch?v=rnEuPU5p89w"
+      source: "japanese with lily|https://www.youtube.com/watch?v=vr8I3dQ0NWU, japanese with lily|https://www.youtube.com/watch?v=rnEuPU5p89w"
     }
   },
   {
@@ -504,7 +504,7 @@ window.WORDS = [
         ["<ruby>剣<rt>けん</rt></ruby>", "sword"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o, リリーと日本語|https://www.youtube.com/watch?v=--wYk4QYuys"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o, japanese with lily|https://www.youtube.com/watch?v=--wYk4QYuys"
     }
   },
   {
@@ -532,7 +532,7 @@ window.WORDS = [
         ["<ruby>気<rt>き</rt></ruby>", "spirit; energy"],
         ["<ruby>迫<rt>はく</rt></ruby>", "urge; force"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=4EbKOze-gbU"
+      source: "japanese with lily|https://www.youtube.com/watch?v=4EbKOze-gbU"
     }
   },
   {
@@ -551,7 +551,7 @@ window.WORDS = [
         ["<ruby>稽<rt>かんが</rt>える</ruby>", "to think over", "moreDetail"],
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=tgRk8UYohX8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=tgRk8UYohX8"
     }
   },
   {
@@ -565,7 +565,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>鍛<rt>きた</rt>える</ruby>", "to temper; to train"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=sA_iv_XkAoA"
+      source: "japanese with lily|https://www.youtube.com/watch?v=sA_iv_XkAoA"
     }
   },
   {
@@ -580,7 +580,7 @@ window.WORDS = [
         ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
         ["<ruby>輩<rt>はい|ぱい</rt></ruby>", "group"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -596,7 +596,7 @@ window.WORDS = [
         ["<ruby>構<rt>がま</rt>え</ruby>", "posture"],
         ["<ruby>構<rt>かま</rt>える</ruby>", "to adopt a posture", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=OtZpi8pCdgg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=OtZpi8pCdgg"
     }
   },
   {
@@ -612,7 +612,7 @@ window.WORDS = [
         ["<ruby>呼<rt>よ</rt>ぶ</ruby>", "to call out", "moreDetail"],
         ["<ruby>吸<rt>す</rt>う</ruby>", "to inhale", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=d-BCXGas6Yw, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw, japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -632,7 +632,7 @@ window.WORDS = [
         ["<ruby>田<rt>でん|た|だ</rt></ruby>", "rice field", "moreDetail"],
         ["<ruby>法<rt>ほう</rt></ruby>", "method"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=SiHMA2TyPjE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=SiHMA2TyPjE"
     }
   },
   {
@@ -647,7 +647,7 @@ window.WORDS = [
         ["<ruby>弓<rt>きゅう|ゆみ</rt></ruby>", "bow"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o, リリーと日本語|https://www.youtube.com/watch?v=--wYk4QYuys"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o, japanese with lily|https://www.youtube.com/watch?v=--wYk4QYuys"
     }
   },
   {
@@ -663,7 +663,7 @@ window.WORDS = [
         ["<ruby>急<rt>いそ</rt>ぐ</ruby>", "to hurry", "moreDetail"],
         ["<ruby>所<rt>しょ</rt></ruby>", "place"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Bj9jC64JA4A"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Bj9jC64JA4A"
     }
   },
   {
@@ -678,7 +678,7 @@ window.WORDS = [
         ["<ruby>水<rt>みず|すい</rt></ruby>", "water"],
         ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=xgGGuSh-pQI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=xgGGuSh-pQI"
     }
   },
   {
@@ -693,7 +693,7 @@ window.WORDS = [
         ["<ruby>無<rt>む</rt></ruby>", "nothing"],
         ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=iu1OsSlJI-g, リリーと日本語|https://www.youtube.com/watch?v=OtZpi8pCdgg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=iu1OsSlJI-g, japanese with lily|https://www.youtube.com/watch?v=OtZpi8pCdgg"
     }
   },
   {
@@ -721,7 +721,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>帯<rt>おび</rt></ruby>", "belt; sash"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -736,7 +736,7 @@ window.WORDS = [
         ["<ruby>押<rt>お</rt>す</ruby>", "to push"],
         ["<ruby>忍<rt>しの</rt>ぶ</ruby>", "to endure"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=k3OXaWBa6GU, リリーと日本語|https://www.youtube.com/watch?v=G8jyhTRj2Xw"
+      source: "japanese with lily|https://www.youtube.com/watch?v=k3OXaWBa6GU, japanese with lily|https://www.youtube.com/watch?v=G8jyhTRj2Xw"
     }
   },
   {
@@ -752,7 +752,7 @@ window.WORDS = [
         ["<ruby>三<rt>さん|み</rt></ruby>", "3"],
         ["<ruby>息<rt>い|いき|そく</rt></ruby>", "breath"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=d-BCXGas6Yw"
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw"
     }
   },
   {
@@ -767,7 +767,7 @@ window.WORDS = [
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"],
         ["<ruby>礼<rt>れい</rt></ruby>", "bow; courtesy"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=YZ_FpwbGIE4"
+      source: "japanese with lily|https://www.youtube.com/watch?v=YZ_FpwbGIE4"
     }
   },
   {
@@ -782,7 +782,7 @@ window.WORDS = [
         ["<ruby>茶<rt>さ|ちゃ</rt></ruby>", "tea (esp. green)"],
         ["<ruby>道<rt>どう|みち</rt></ruby>", "way; path"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o"
     }
   },
   {
@@ -797,7 +797,7 @@ window.WORDS = [
         ["<ruby>精<rt>せい</rt></ruby>", "energy"],
         ["<ruby>神<rt>しん|かみ</rt></ruby>", "god"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=sA_iv_XkAoA, リリーと日本語|https://www.youtube.com/watch?v=S4qfuAW69Hk"
+      source: "japanese with lily|https://www.youtube.com/watch?v=sA_iv_XkAoA, japanese with lily|https://www.youtube.com/watch?v=S4qfuAW69Hk"
     }
   },
   {
@@ -812,7 +812,7 @@ window.WORDS = [
         ["<ruby>生<rt>せい</rt></ruby>", "born"],
         ["<ruby>徒<rt>と</rt></ruby>", "junior"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9Chbe3mZcNI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9Chbe3mZcNI"
     }
   },
   {
@@ -828,7 +828,7 @@ window.WORDS = [
         ["<ruby>座<rt>ざ</rt></ruby>", "seat"],
         ["<ruby>座<rt>すわ</rt>る</ruby>", "to sit (down)", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=k3OXaWBa6GU, リリーと日本語|https://www.youtube.com/watch?v=YZ_FpwbGIE4"
+      source: "japanese with lily|https://www.youtube.com/watch?v=k3OXaWBa6GU, japanese with lily|https://www.youtube.com/watch?v=YZ_FpwbGIE4"
     }
   },
   {
@@ -843,7 +843,7 @@ window.WORDS = [
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"],
         ["<ruby>輩<rt>はい|ぱい</rt></ruby>", "group"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY, リリーと日本語|https://www.youtube.com/watch?v=177zTctX2wE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY, japanese with lily|https://www.youtube.com/watch?v=177zTctX2wE"
     }
   },
   {
@@ -858,7 +858,7 @@ window.WORDS = [
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"],
         ["<ruby>生<rt>せい</rt></ruby>", "born"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=k3OXaWBa6GU, リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY, リリーと日本語|https://www.youtube.com/watch?v=9Chbe3mZcNI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=k3OXaWBa6GU, japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY, japanese with lily|https://www.youtube.com/watch?v=9Chbe3mZcNI"
     }
   },
   {
@@ -873,7 +873,7 @@ window.WORDS = [
         ["<ruby>師<rt>し</rt></ruby>", "teacher; master"],
         ["<ruby>範<rt>はん</rt></ruby>", "example"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9Chbe3mZcNI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9Chbe3mZcNI"
     }
   },
   {
@@ -889,7 +889,7 @@ window.WORDS = [
         ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"],
         ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=sA_iv_XkAoA"
+      source: "japanese with lily|https://www.youtube.com/watch?v=sA_iv_XkAoA"
     }
   },
   {
@@ -903,7 +903,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>白<rt>しろ</rt></ruby>", "white"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=rcEgq0LanSg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=rcEgq0LanSg"
     }
   },
   {
@@ -918,7 +918,7 @@ window.WORDS = [
         ["<ruby>姿<rt>し|すがた</rt></ruby>", "appearance"],
         ["<ruby>勢<rt>せい</rt></ruby>", "power; energy"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=d-BCXGas6Yw, リリーと日本語|https://www.youtube.com/watch?v=nkhbge-mHbM, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw, japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -933,7 +933,7 @@ window.WORDS = [
         ["<ruby>師<rt>し</rt></ruby>", "teacher; master"],
         ["<ruby>匠<rt>しょう</rt></ruby>", "craftsman"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9Chbe3mZcNI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9Chbe3mZcNI"
     }
   },
   {
@@ -950,7 +950,7 @@ window.WORDS = [
         ["<ruby>負<rt>ぶ|まけ</rt></ruby>", "to lose"],
         ["<ruby>負<rt>ま</rt>ける</ruby>", "to lose", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=rcEgq0LanSg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=rcEgq0LanSg"
     }
   },
   {
@@ -968,7 +968,7 @@ window.WORDS = [
         ["<ruby>稽<rt>かんが</rt>える</ruby>", "to think over", "moreDetail"],
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=BtI8ReLcSEg, リリーと日本語|https://www.youtube.com/watch?v=vr8I3dQ0NWU"
+      source: "japanese with lily|https://www.youtube.com/watch?v=BtI8ReLcSEg, japanese with lily|https://www.youtube.com/watch?v=vr8I3dQ0NWU"
     }
   },
   {
@@ -984,7 +984,7 @@ window.WORDS = [
         ["<ruby>涛<rt>とう</rt></ruby>", "waves"],
         ["<ruby>館<rt>かん</rt></ruby>", "official building"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -999,7 +999,7 @@ window.WORDS = [
         ["<ruby>相<rt>す|あい</rt></ruby>", "together; mutually"],
         ["<ruby>撲<rt>もう|ぼく</rt></ruby>", "to beat; to strike"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=--wYk4QYuys"
+      source: "japanese with lily|https://www.youtube.com/watch?v=--wYk4QYuys"
     }
   },
   {
@@ -1014,7 +1014,7 @@ window.WORDS = [
         ["<ruby>月<rt>つき|げつ</rt></ruby>", "moon"],
         ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=jWc4Rh8dlzg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=jWc4Rh8dlzg"
     }
   },
   {
@@ -1029,7 +1029,7 @@ window.WORDS = [
         ["<ruby>短<rt>たん</rt></ruby>", "short"],
         ["<ruby>棒<rt>ぼう</rt></ruby>", "rod; stick"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss"
+      source: "japanese with lily|https://www.youtube.com/watch?v=f33galIGdss"
     }
   },
   {
@@ -1045,7 +1045,7 @@ window.WORDS = [
         ["<ruby>丹<rt>たん</rt></ruby>", "vermilion; elixir of life; sincerity", "moreDetail"],
         ["<ruby>田<rt>でん|た|だ</rt></ruby>", "rice field", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=f33galIGdss, japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -1089,7 +1089,7 @@ window.WORDS = [
         ["<ruby>残<rt>のこ</rt>す</ruby>", "to leave (behind)", "moreDetail"],
         ["<ruby>心<rt>しん|こころ</rt></ruby>", "core; mind; heart"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o"
     }
   },
   {
@@ -1105,7 +1105,7 @@ window.WORDS = [
         ["<ruby>座<rt>すわ</rt>る</ruby>", "to sit", "moreDetail"],
         ["<ruby>礼<rt>れい</rt></ruby>", "bow; courtesy"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=YZ_FpwbGIE4"
+      source: "japanese with lily|https://www.youtube.com/watch?v=YZ_FpwbGIE4"
     }
   },
   {
@@ -1133,7 +1133,7 @@ window.WORDS = [
         ["<ruby>安<rt>あん</rt></ruby>", "peaceful"],
         ["<ruby>定<rt>てい</rt></ruby>", "determined; fixed"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=nkhbge-mHbM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM"
     }
   },
   {
@@ -1148,7 +1148,7 @@ window.WORDS = [
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
         ["<ruby>さばき</ruby>", "handling; -﻿work"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo"
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo"
     }
   },
   {
@@ -1165,7 +1165,7 @@ window.WORDS = [
         ["<ruby>分<rt>わ</rt>ける</ruby>", "to divide (into)", "moreDetail"],
         ["<ruby>解<rt>かい</rt></ruby>", "comprehension", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY, https://www.youtube.com/watch?v=YbNNXeGhRY0"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY, https://www.youtube.com/watch?v=YbNNXeGhRY0"
     }
   },
   {
@@ -1180,7 +1180,7 @@ window.WORDS = [
         ["<ruby>中<rt>ちゅう|なか</rt></ruby>", "center; middle; inside"],
         ["<ruby>段<rt>だん</rt></ruby>", "step; level"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -1194,7 +1194,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>大<rt>だい</rt></ruby>", "big; major"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9doY2sHo6vI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9doY2sHo6vI"
     }
   },
   {
@@ -1210,7 +1210,7 @@ window.WORDS = [
         ["<ruby>武<rt>ぶ</rt></ruby>", "warrior"],
         ["<ruby>線<rt>せん</rt></ruby>", "line"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss"
+      source: "japanese with lily|https://www.youtube.com/watch?v=f33galIGdss"
     }
   },
   {
@@ -1225,7 +1225,7 @@ window.WORDS = [
         ["<ruby>下<rt>げ|か|した</rt></ruby>", "lower; below"],
         ["<ruby>段<rt>だん</rt></ruby>", "step; level"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -1240,7 +1240,7 @@ window.WORDS = [
         ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=L17SWSFQL4k"
+      source: "japanese with lily|https://www.youtube.com/watch?v=L17SWSFQL4k"
     }
   },
   {
@@ -1255,7 +1255,7 @@ window.WORDS = [
         ["<ruby>半<rt>はん</rt></ruby>", "half"],
         ["<ruby>身<rt>み</rt></ruby>", "one’s body"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=MxmaIFji55g, japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -1269,7 +1269,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>左<rt>ひだり</rt></ruby>", "left"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A2qija6nsWo, リリーと日本語|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
     }
   },
   {
@@ -1284,7 +1284,7 @@ window.WORDS = [
         ["<ruby>引<rt>ひ</rt>く</ruby>", "to pull"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI, リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI, japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo"
     }
   },
   {
@@ -1299,7 +1299,7 @@ window.WORDS = [
         ["<ruby>引<rt>ひ</rt>く</ruby>", "to pull"],
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
     }
   },
   {
@@ -1318,7 +1318,7 @@ window.WORDS = [
         ["<ruby>稽<rt>かんが</rt>える</ruby>", "to think over", "moreDetail"],
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=tgRk8UYohX8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=tgRk8UYohX8"
     }
   },
   {
@@ -1335,7 +1335,7 @@ window.WORDS = [
         ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble", "moreDetail"],
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -1350,7 +1350,7 @@ window.WORDS = [
         ["<ruby>軸<rt>じく</rt></ruby>", "axis"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo"
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo"
     }
   },
   {
@@ -1379,7 +1379,7 @@ window.WORDS = [
         ["<ruby>上<rt>じょう|うえ|あ</rt></ruby>", "upper; above"],
         ["<ruby>段<rt>だん</rt></ruby>", "step; level"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -1407,7 +1407,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>型<rt>かた</rt></ruby>", "mold; model"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9doY2sHo6vI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9doY2sHo6vI"
     }
   },
   {
@@ -1421,7 +1421,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>形<rt>かた</rt></ruby>", "shape; form"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9doY2sHo6vI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9doY2sHo6vI"
     }
   },
   {
@@ -1437,7 +1437,7 @@ window.WORDS = [
         ["<ruby>懸<rt>けん</rt>命<rt>めい</rt></ruby>", "eager; strenuous", "moreDetail"],
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=4EbKOze-gbU"
+      source: "japanese with lily|https://www.youtube.com/watch?v=4EbKOze-gbU"
     }
   },
   {
@@ -1451,7 +1451,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
     }
   },
   {
@@ -1467,7 +1467,7 @@ window.WORDS = [
         ["<ruby>合<rt>あい|ごう|がっ</rt></ruby>", "to join; to match"],
         ["<ruby>合<rt>あ</rt>う</ruby>", "to join; to match", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=QrfPj8iSZzE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=QrfPj8iSZzE"
     }
   },
   {
@@ -1482,7 +1482,7 @@ window.WORDS = [
         ["<ruby>基<rt>き|もと</rt></ruby>", "base; basic"],
         ["<ruby>本<rt>ほん</rt></ruby>", "book; essence"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE, リリーと日本語|https://www.youtube.com/watch?v=tgRk8UYohX8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE, japanese with lily|https://www.youtube.com/watch?v=tgRk8UYohX8"
     }
   },
   {
@@ -1496,7 +1496,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>決<rt>き</rt>める</ruby>", "to decide"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=QrfPj8iSZzE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=QrfPj8iSZzE"
     }
   },
   {
@@ -1511,7 +1511,7 @@ window.WORDS = [
         ["<ruby>基<rt>き|もと</rt></ruby>", "base; basic"],
         ["<ruby>礎<rt>そ</rt></ruby>", "foundation stone"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=nkhbge-mHbM, リリーと日本語|https://www.youtube.com/watch?v=tgRk8UYohX8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=tgRk8UYohX8"
     }
   },
   {
@@ -1543,7 +1543,7 @@ window.WORDS = [
         ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble"],
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -1587,7 +1587,7 @@ window.WORDS = [
         ["<ruby>合<rt>あい|ごう|がっ</rt></ruby>", "to join; to match"],
         ["<ruby>合<rt>あ</rt>う</ruby>", "to join; to match", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=56CZigBX-2o, リリーと日本語|https://www.youtube.com/watch?v=4EbKOze-gbU, リリーと日本語|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
+      source: "japanese with lily|https://www.youtube.com/watch?v=56CZigBX-2o, japanese with lily|https://www.youtube.com/watch?v=4EbKOze-gbU, japanese with lily|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
     }
   },
   {
@@ -1597,12 +1597,12 @@ window.WORDS = [
     english: {
       romaji: "mae ashi",
       main: "front leg/foot",
-      note: "basic terms",
+      note: "basic terms; anatomy",
       kanjiBreakdown: [
         ["<ruby>前<rt>まえ|ぜん</rt></ruby>", "(in) front"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo, japanese with lily|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
     }
   },
   {
@@ -1616,7 +1616,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>右<rt>みぎ</rt></ruby>", "right"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A2qija6nsWo, リリーと日本語|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
     }
   },
   {
@@ -1646,7 +1646,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>斜<rt>なな</rt>め</ruby>", "diagonal; slanting; oblique"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss"
+      source: "japanese with lily|https://www.youtube.com/watch?v=f33galIGdss"
     }
   },
   {
@@ -1676,7 +1676,7 @@ window.WORDS = [
         ["<ruby>続<rt>つづ</rt>ける</ruby>", "to continue", "moreDetail"],
         ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=rcEgq0LanSg, リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g"
+      source: "japanese with lily|https://www.youtube.com/watch?v=rcEgq0LanSg, japanese with lily|https://www.youtube.com/watch?v=MxmaIFji55g"
     }
   },
   {
@@ -1692,7 +1692,7 @@ window.WORDS = [
         ["<ruby>中<rt>ちゅう|なか</rt></ruby>", "center; middle; inside"],
         ["<ruby>線<rt>せん</rt></ruby>", "line"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=f33galIGdss, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=f33galIGdss, japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -1707,7 +1707,7 @@ window.WORDS = [
         ["<ruby>正<rt>せい|しょう|ただしい</rt></ruby>", "correct"],
         ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8, リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
     }
   },
   {
@@ -1721,7 +1721,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=4EbKOze-gbU"
+      source: "japanese with lily|https://www.youtube.com/watch?v=4EbKOze-gbU"
     }
   },
   {
@@ -1735,7 +1735,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Lud7GCD-2eY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Lud7GCD-2eY"
     }
   },
   {
@@ -1781,7 +1781,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>小<rt>こ|しょう</rt></ruby>", "small; minor"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9doY2sHo6vI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9doY2sHo6vI"
     }
   },
   {
@@ -1796,7 +1796,7 @@ window.WORDS = [
         ["<ruby>初<rt>しょ|はじ</rt></ruby>", "first; beginning"],
         ["<ruby>段<rt>だん</rt></ruby>", "step; level"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=9doY2sHo6vI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=9doY2sHo6vI"
     }
   },
   {
@@ -1825,7 +1825,7 @@ window.WORDS = [
         ["<ruby>側<rt>そく</rt></ruby>", "side"],
         ["<ruby>面<rt>めん</rt></ruby>", "face; mask"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
     }
   },
   {
@@ -1841,7 +1841,7 @@ window.WORDS = [
         ["<ruby>場<rt>じょう|ば</rt></ruby>", "place", "moreDetail"],
         ["<ruby>形<rt>かた</rt></ruby>", "shape; form"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=RA3aYP0cUdk"
+      source: "japanese with lily|https://www.youtube.com/watch?v=RA3aYP0cUdk"
     }
   },
   {
@@ -1859,7 +1859,7 @@ window.WORDS = [
         ["<ruby>稽<rt>かんが</rt>える</ruby>", "to think over", "moreDetail"],
         ["<ruby>古<rt>こ|ふるい</rt></ruby>", "old", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=tgRk8UYohX8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=tgRk8UYohX8"
     }
   },
   {
@@ -1874,7 +1874,7 @@ window.WORDS = [
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"],
         ["<ruby>方<rt>かた</rt></ruby>", "direction; way"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
     }
   },
   {
@@ -1889,7 +1889,7 @@ window.WORDS = [
         ["<ruby>待<rt>ま</rt>つ</ruby>", "to wait"],
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=L17SWSFQL4k"
+      source: "japanese with lily|https://www.youtube.com/watch?v=L17SWSFQL4k"
     }
   },
   {
@@ -1904,7 +1904,7 @@ window.WORDS = [
         ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"],
         ["<ruby>さばき</ruby>", "handling; -﻿work"]
       ],
-      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0, リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0, japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
     }
   },
   {
@@ -1919,7 +1919,7 @@ window.WORDS = [
         ["<ruby>対<rt>たい</rt></ruby>", "equal; even"],
         ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Lud7GCD-2eY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Lud7GCD-2eY"
     }
   },
   {
@@ -1934,7 +1934,7 @@ window.WORDS = [
         ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"],
         ["<ruby>軸<rt>じく</rt></ruby>", "axis"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g, リリーと日本語|https://www.youtube.com/watch?v=hI0EraozJp8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=MxmaIFji55g, japanese with lily|https://www.youtube.com/watch?v=hI0EraozJp8"
     }
   },
   {
@@ -1948,7 +1948,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>縦<rt>たて</rt></ruby>", "vertical"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
     }
   },
   {
@@ -1963,7 +1963,7 @@ window.WORDS = [
         ["<ruby>得<rt>とく</rt>意<rt>い</rt></ruby>", "one’s strong point/specialty"],
         ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -1979,7 +1979,7 @@ window.WORDS = [
         ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"],
         ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
     }
   },
   {
@@ -1994,7 +1994,7 @@ window.WORDS = [
         ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"],
         ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -2010,7 +2010,7 @@ window.WORDS = [
         ["<ruby>運<rt>はこ</rt>ぶ</ruby>", "to carry", "moreDetail"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=icIKgtD9KPs"
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo, japanese with lily|https://www.youtube.com/watch?v=icIKgtD9KPs"
     }
   },
   {
@@ -2038,7 +2038,7 @@ window.WORDS = [
         ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=icIKgtD9KPs, リリーと日本語|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo, japanese with lily|https://www.youtube.com/watch?v=icIKgtD9KPs, japanese with lily|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
     }
   },
 
@@ -2053,7 +2053,7 @@ window.WORDS = [
       kanjiBreakdown: [
         ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -2070,7 +2070,7 @@ window.WORDS = [
         ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble", "moreDetail"],
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=6-fMxG62kiY"
+      source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
     }
   },
   {
@@ -2085,7 +2085,7 @@ window.WORDS = [
         ["<ruby>上<rt>じょう|うえ|あ</rt></ruby>", "upper; above"],
         ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -2116,7 +2116,7 @@ window.WORDS = [
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
         ["<ruby>払<rt>はら</rt>う</ruby>", "to sweep; to pay"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
     }
   },
   {
@@ -2132,7 +2132,7 @@ window.WORDS = [
         ["<ruby>歩<rt>ほ</rt></ruby>", "step", "moreDetail"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=MxmaIFji55g"
+      source: "japanese with lily|https://www.youtube.com/watch?v=MxmaIFji55g"
     }
   },
   {
@@ -2148,7 +2148,7 @@ window.WORDS = [
         ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"],
         ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=p8xRZ9G_uFE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=p8xRZ9G_uFE"
     }
   },
   {
@@ -2195,7 +2195,7 @@ window.WORDS = [
         ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
         ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
     }
   },
   {
@@ -2211,7 +2211,7 @@ window.WORDS = [
         ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
         ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
     }
   },
   {
@@ -2227,7 +2227,7 @@ window.WORDS = [
         ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
         ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
     }
   },
   {
@@ -2243,7 +2243,7 @@ window.WORDS = [
         ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
         ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
     }
   },
   {
@@ -2259,7 +2259,7 @@ window.WORDS = [
         ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
         ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
     }
   },
   {
@@ -2272,11 +2272,11 @@ window.WORDS = [
       note: "techniques",
       kanjiBreakdown: [
         ["<ruby>回<rt>まわ</rt>す</ruby>", "to turn (tr.)"],
-        ["<ruby>回<rt>まわ</rt>る</ruby>", "to turn (intr.)"],
+        ["<ruby>回<rt>まわ</rt>る</ruby>", "to turn (intr.)", "moreDetail"],
         ["<ruby>猿<rt>えん</rt>臂<rt>ぴ</rt></ruby>", "monkey arm"],
         ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=cQUFz3KieTM"
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
     }
   },
   {
@@ -2292,7 +2292,7 @@ window.WORDS = [
         ["<ruby>動<rt>どう</rt></ruby>", "move"],
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag, https://www.youtube.com/watch?v=YbNNXeGhRY0"
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag, https://www.youtube.com/watch?v=YbNNXeGhRY0"
     }
   },
   {
@@ -2309,7 +2309,7 @@ window.WORDS = [
         ["<ruby>鎮<rt>しず</rt>まる</ruby>", "to quiet down (intr.)"],
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag, https://www.youtube.com/watch?v=YbNNXeGhRY0"
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag, https://www.youtube.com/watch?v=YbNNXeGhRY0"
     }
   },
   {
@@ -2324,7 +2324,7 @@ window.WORDS = [
         ["<ruby>踏<rt>ふ</rt>む</ruby>", "to step on"],
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=FOnKGeGtszo, リリーと日本語|https://www.youtube.com/watch?v=icIKgtD9KPs, https://youtu.be/sw2IdSatS8w?t=1033&si=0sMf5J7SWai477PI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo, japanese with lily|https://www.youtube.com/watch?v=icIKgtD9KPs, https://youtu.be/sw2IdSatS8w?t=1033&si=0sMf5J7SWai477PI"
     }
   },
   {
@@ -2341,7 +2341,7 @@ window.WORDS = [
         ["<ruby>込<rt>こ</rt>む</ruby>", "to go into", "moreDetail"],
         ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
     }
   },
   {
@@ -2357,7 +2357,7 @@ window.WORDS = [
         ["<ruby>段<rt>だん</rt></ruby>", "step; level"],
         ["<ruby>払<rt>はら</rt>う</ruby>", "to sweep; to pay"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -2373,7 +2373,7 @@ window.WORDS = [
         ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
         ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
     }
   },
   {
@@ -2389,7 +2389,7 @@ window.WORDS = [
         ["<ruby>字<rt>じ</rt></ruby>", "letter; kanji"],
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
     }
   },
   {
@@ -2405,7 +2405,7 @@ window.WORDS = [
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
         ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
     }
   },
   {
@@ -2421,7 +2421,7 @@ window.WORDS = [
         ["<ruby>刀<rt>とう|かたな</rt></ruby>", "knife; sword"],
         ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8, リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
     }
   },
   {
@@ -2437,7 +2437,7 @@ window.WORDS = [
         ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"],
         ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
     }
   },
   {
@@ -2453,7 +2453,7 @@ window.WORDS = [
         ["<ruby>月<rt>つき|げつ</rt></ruby>", "moon"],
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
     }
   },
   {
@@ -2469,7 +2469,7 @@ window.WORDS = [
         ["<ruby>行<rt>こう</rt></ruby>", "going; line"],
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
     }
   },
   {
@@ -2487,7 +2487,7 @@ window.WORDS = [
         ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
         ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
     }
   },
   {
@@ -2517,7 +2517,7 @@ window.WORDS = [
         ["<ruby>引<rt>ひ</rt>く</ruby>", "to pull"],
         ["<ruby>込<rt>こ</rt>む</ruby>", "to go into"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=RA3aYP0cUdk"
+      source: "japanese with lily|https://www.youtube.com/watch?v=RA3aYP0cUdk"
     }
   },
   {
@@ -2532,7 +2532,7 @@ window.WORDS = [
         ["<ruby>膝<rt>ひざ</rt></ruby>", "knee"],
         ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
     }
   },
   {
@@ -2547,7 +2547,7 @@ window.WORDS = [
         ["<ruby>一<rt>いっ</rt>本<rt>ぽん</rt></ruby>", "1"],
         ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=2MkYQwDGsY8, リリーと日本語|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
     }
   },
   {
@@ -2563,7 +2563,7 @@ window.WORDS = [
         ["<ruby>字<rt>じ</rt></ruby>", "letter; kanji"],
         ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=YbNNXeGhRY0"
+      source: "japanese with lily|https://www.youtube.com/watch?v=YbNNXeGhRY0"
     }
   },
   {
@@ -2578,7 +2578,7 @@ window.WORDS = [
         ["<ruby>角<rt>かど</rt></ruby>", "corner; edge"],
         ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
       ],
-      source: "リリーと日本語|https://www.youtube.com/watch?v=nTZznpXByYg"
+      source: "japanese with lily|https://www.youtube.com/watch?v=nTZznpXByYg"
     }
   },
   {
@@ -2597,6 +2597,351 @@ window.WORDS = [
     }
   },
   {
+    kanji: "踵落とし蹴り",
+    kana: "かかとおとしげり",
+    japanese: "<ruby>踵<rt>かかと</rt>落<rt>お</rt>とし<rt></rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "kakato otoshi geri",
+      main: "axe kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>踵<rt>かかと</rt></ruby>", "heel"],
+        ["<ruby>落<rt>お</rt>とす</ruby>", "to drop"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "掛け受け",
+    kana: "かけうけ",
+    japanese: "<ruby>掛<rt>か</rt>け<rt></rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "kake uke",
+      main: "hooking block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>かける</ruby>", "to hang up (e.g. a coat)"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "https://www.youtube.com/watch?v=nTZznpXByYg"
+    }
+  },
+  {
+    kanji: "関節蹴り",
+    kana: "かんせつげり",
+    japanese: "<ruby>関<rt>かん</rt>節<rt>せつ</rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "kansetsu geri",
+      main: "stomp kick <i>(side kick to the knee)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>関<rt>かん</rt>節<rt>せつ</rt></ruby>", "joint"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "関節技",
+    kana: "かんせつわざ",
+    japanese: "<ruby>関<rt>かん</rt>節<rt>せつ</rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "kansetsu waza",
+      main: "joint locks <i>(part of <b>ne waza</b>)</i>",
+      note: "techniques; judo",
+      kanjiBreakdown: [
+        ["<ruby>関<rt>かん</rt>節<rt>せつ</rt></ruby>", "joint"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=zsfDkp-nsV4"
+    }
+  },
+  {
+    kanji: "蹴上げ",
+    kana: "けあげ",
+    japanese: "<ruby>蹴<rt>け</rt>上<rt>あ</rt>げ</ruby>",
+    english: {
+      romaji: "keage",
+      main: "snap kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"],
+        ["<ruby>上<rt>じょう|うえ|あ</rt></ruby>", "upper; above"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "蹴込み",
+    kana: "けこみ",
+    japanese: "<ruby>蹴<rt>け</rt>込<rt>こ</rt>み</ruby>",
+    english: {
+      romaji: "kekomi",
+      main: "thrust kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"],
+        ["<ruby>込<rt>こ</rt>む</ruby>", "to go into"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "騎馬立ち",
+    kana: "きばだち",
+    japanese: "<ruby>騎<rt>き</rt>馬<rt>ば</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "kiba dachi",
+      main: "horse riding stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>騎<rt>き</rt></ruby>", "equestrian"],
+        ["<ruby>馬<rt>ば</rt></ruby>", "horse"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "切り返し",
+    kana: "きりかえし",
+    japanese: "<ruby>切<rt>き</rt>り<rt></rt>返<rt>かえ</rt>し</ruby>",
+    english: {
+      romaji: "kirikaeshi",
+      main: "counterattack; generally, a quick switch/change: in <b>sonoba geiko</b>, switching legs instead of moving in space; in <b>sumō</b>, twisting backward knee trip",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>切<rt>き</rt>る</ruby>", "to cut"],
+        ["<ruby>返<rt>かえ</rt>す</ruby>", "to return; to put back"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=RA3aYP0cUdk"
+    }
+  },
+  {
+    kanji: "刻み突き",
+    kana: "きざみづき",
+    japanese: "<ruby>刻<rt>きざ</rt>み<rt></rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "kizami zuki",
+      main: "jab/front hand punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>刻<rt>きざ</rt>む</ruby>", "to chop; to mince"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+    }
+  },
+  {
+    kanji: "後屈立ち",
+    kana: "こうくつだち",
+    japanese: "<ruby>後<rt>こう</rt>屈<rt>くつ</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "kōkutsu dachi",
+      main: "back stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
+        ["<ruby>屈<rt>くっ</rt>する</ruby>", "to bend (tr.)"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "熊手受け",
+    kana: "くまでうけ",
+    japanese: "<ruby>熊<rt>くま</rt>手<rt>で</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "kumade uke",
+      main: "bear hand block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>熊<rt>くま</rt></ruby>", "bear"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "https://www.youtube.com/watch?v=nTZznpXByYg"
+    }
+  },
+  {
+    kanji: "前蹴り",
+    kana: "まえげり",
+    japanese: "<ruby>前<rt>まえ</rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "mae geri",
+      main: "front kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>前<rt>まえ|ぜん</rt></ruby>", "(in) front"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "卍受け",
+    kana: "まんじうけ",
+    japanese: "<ruby>卍<rt>まんじ</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "manji uke",
+      main: "<b>gedan barai</b> + <b>jodan soto uke</b> block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>卍<rt>まんじ</rt></ruby>", "swastika"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "回し蹴り",
+    kana: "まわしげり",
+    japanese: "<ruby>回<rt>まわ</rt>し<rt></rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "mawashi geri",
+      main: "roundhouse kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>回<rt>まわ</rt>す</ruby>", "to turn (tr.)"],
+        ["<ruby>回<rt>まわ</rt>る</ruby>", "to turn (intr.)", "moreDetail"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "三日月蹴り",
+    kana: "みかづきげり",
+    japanese: "<ruby>三<rt>み</rt>日<rt>か</rt>月<rt>づき</rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "mikazuki geri",
+      main: "crescent kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>三<rt>さん|み</rt></ruby>", "3"],
+        ["<ruby>日<rt>か</rt></ruby>", "day"],
+        ["<ruby>月<rt>つき|げつ</rt></ruby>", "moon"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "水流れの構え",
+    kana: "みずながれのかまえ",
+    japanese: "<ruby>水<rt>みず</rt>流<rt>なが</rt>れの<rt></rt>構<rt>かま</rt>え</ruby>",
+    english: {
+      romaji: "mizu nagare no kamae",
+      main: "water flowing posture <i>(arm tilted slightly down & to the inside; <b>heian godan</b> movements 3 & 6)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>水<rt>みず|すい</rt></ruby>", "water"],
+        ["<ruby>流<rt>なが</rt>れ</ruby>", "flow"],
+        ["<ruby>構<rt>がま</rt>え</ruby>", "posture"],
+        ["<ruby>構<rt>かま</rt>える</ruby>", "to adopt a posture", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=p8xRZ9G_uFE"
+    }
+  },
+  {
+    kanji: "諸手受け",
+    kana: "もろてうけ",
+    japanese: "<ruby>諸<rt>もろ</rt>手<rt>て</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "morote uke",
+      main: "block w/ two hands/augmented block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>諸<rt>もろ</rt></ruby>", "both"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "諸手突き",
+    kana: "もろてづき",
+    japanese: "<ruby>諸<rt>もろ</rt>手<rt>て</rt>突<rt>づき</rt>き</ruby>",
+    english: {
+      romaji: "morote zuki",
+      main: "punch w/ two hands/double punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>諸<rt>もろ</rt></ruby>", "both"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "https://www.youtube.com/watch?v=US2ZOtrmmM8"
+    }
+  },
+  {
+    kanji: "基立ち",
+    kana: "もとだち",
+    japanese: "<ruby>基<rt>もと</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "moto dachi",
+      main: "foundational stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>基<rt>き|もと</rt></ruby>", "base; basic"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "結び立ち",
+    kana: "むすびだち",
+    japanese: "<ruby>結<rt>むす</rt>び<rt></rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "musubi dachi",
+      main: "informal attention stance <i>(heels together)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>結<rt>むす</rt>ぶ</ruby>", "to tie; to link"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "投げ技",
+    kana: "なげわざ",
+    japanese: "<ruby>投<rt>な</rt>げ<rt></rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "nage waza",
+      main: "throwing techniques",
+      note: "techniques; judo",
+      kanjiBreakdown: [
+        ["<ruby>投<rt>な</rt>げる</ruby>", "to throw"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=zsfDkp-nsV4"
+    }
+  },
+  {
+    kanji: "中高一本拳",
+    kana: "なかだかいっぽんけん",
+    japanese: "<ruby>中<rt>なか</rt>高<rt>だか</rt>一<rt>いっ</rt>本<rt>ぽん</rt>拳<rt>けん</rt></ruby>",
+    english: {
+      romaji: "nakadaka ippon ken",
+      main: "one-knuckle fist w/ the middle knuckle raised",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>中<rt>ちゅう|なか</rt></ruby>", "center; middle; inside"],
+        ["<ruby>高<rt>たか</rt>い</ruby>", "high; tall​"],
+        ["<ruby>一<rt>いっ</rt>本<rt>ぽん</rt></ruby>", "1"],
+        ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
     kanji: "",
     kana: "",
     japanese: "<ruby></ruby>",
@@ -2609,7 +2954,7 @@ window.WORDS = [
         ["<ruby><rt></rt></ruby>", ""],
         ["<ruby><rt></rt></ruby>", ""]
       ],
-      source: "リリーと日本語|"
+      source: "japanese with lily|"
     }
   }
 ];
