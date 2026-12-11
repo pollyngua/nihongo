@@ -1668,8 +1668,8 @@ window.WORDS = [
     japanese: "<ruby>連<rt>れん</rt>続<rt>ぞく</rt>技<rt>わざ</rt></ruby>",
     english: {
       romaji: "renzoku waza",
-      main: "continuous techniques/combinations",
-      note: "basic terms",
+      main: "continuous/consecutive techniques/combinations",
+      note: "techniques",
       kanjiBreakdown: [
         ["<ruby>連<rt>れん</rt>続<rt>ぞく</rt></ruby>", "continuation; succession"],
         ["<ruby>連<rt>れん</rt></ruby>", "series; things strung together", "moreDetail"],
@@ -2939,6 +2939,193 @@ window.WORDS = [
         ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
       ],
       source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "寝技",
+    kana: "ねわざ",
+    japanese: "<ruby>寝<rt>ね</rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "ne waza",
+      main: "ground techniques",
+      note: "techniques; judo",
+      kanjiBreakdown: [
+        ["<ruby>寝<rt>ね</rt></ruby>", "sleep"],
+        ["<ruby>寝<rt>ね</rt>る</ruby>", "to sleep", "moreDetail"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=zsfDkp-nsV4"
+    }
+  },
+  {
+    kanji: "粘り",
+    kana: "ねばり",
+    japanese: "<ruby>粘<rt>ねば</rt>り</ruby>",
+    english: {
+      romaji: "nebari",
+      main: "stickiness <i>(of the technique/movement)</i>",
+      note: "basic terms; techniques",
+      kanjiBreakdown: [
+        ["<ruby>粘<rt>ねば</rt>り</ruby>", "stickiness"]
+      ],
+      source: "https://youtu.be/vQtEf_4E8S8?si=uVeD1eNV3PEtIrjz&t=1168"
+    }
+  },
+  {
+    kanji: "猫足立ち",
+    kana: "ねこあしだち",
+    japanese: "<ruby>猫<rt>ねこ</rt>足<rt>あし</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "nekoashi dachi",
+      main: "cat stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>猫<rt>ねこ</rt></ruby>", "cat"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "二段蹴り",
+    kana: "にだんげり",
+    japanese: "<ruby>二<rt>に</rt>段<rt>だん</rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "nidan geri",
+      main: "<a href='https://www.youtube.com/watch?v=yqRtY7NJwwg'>double kick</a> <i>(not the same as <b>tobi mae geri</b>)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>二<rt>に</rt></ruby>", "2"],
+        ["<ruby>段<rt>だん</rt></ruby>", "step; level"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "貫手",
+    kana: "ぬきて",
+    japanese: "<ruby>貫<rt>ぬき</rt>手<rt>て</rt></ruby>",
+    english: {
+      romaji: "nukite",
+      main: "spear hand",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>貫<rt>つらぬ</rt>く</ruby>", "to pierce"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "追突き",
+    kana: "おいづき",
+    japanese: "<ruby>追<rt>おい</rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "oi zuki",
+      main: "lunge punch/following punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>追<rt>お</rt>う</ruby>", "to chase"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+    }
+  },
+  {
+    kanji: "抑え込み技",
+    kana: "おさえこみわざ",
+    japanese: "<ruby>抑<rt>おさ</rt>え<rt></rt>込<rt>こ</rt>み<rt></rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "osaekomi waza",
+      main: "pinning techniques <i>(part of <b>ne waza</b>)</i>",
+      note: "techniques; judo",
+      kanjiBreakdown: [
+        ["<ruby>抑<rt>おさ</rt>える</ruby>", "to restrain"],
+        ["<ruby>込<rt>こ</rt>む</ruby>", "to go into"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=zsfDkp-nsV4"
+    }
+  },
+  {
+    kanji: "落とし受け",
+    kana: "おとしうけ",
+    japanese: "<ruby>落<rt>お</rt>とし<rt></rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "otoshi uke",
+      main: "dropping block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>落<rt>お</rt>とす</ruby>", "to drop"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "https://www.youtube.com/watch?v=nTZznpXByYg"
+    }
+  },
+  {
+    kanji: "連突き",
+    kana: "れんづき",
+    japanese: "<ruby>連<rt>れん</rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "ren zuki",
+      main: "consecutive punches",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>連<rt>れん</rt></ruby>", "series; things strung together"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "レの字立ち",
+    kana: "レのじだち",
+    japanese: "<ruby>レの<rt></rt>字<rt>じ</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "renoji dachi",
+      main: "L-stance/レ-stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>字<rt>じ</rt></ruby>", "character; kanji"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "三戦立ち",
+    kana: "さんちんだち",
+    japanese: "<ruby>三<rt>さん</rt>戦<rt>ちん</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "sanchin dachi",
+      main: "three-battles stance <i>(from <b>sanchin</b> kata)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>三<rt>さん|み</rt></ruby>", "3"],
+        ["<ruby>戦<rt>いくさ</rt></ruby>", "war; battle"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "青竜刀",
+    kana: "せいりゅうとう",
+    japanese: "<ruby>青<rt>せい</rt>竜<rt>りゅう</rt>刀<rt>とう</rt></ruby>",
+    english: {
+      romaji: "seiryūtō",
+      main: "ox jaw hand <i>(base of <b>shutō</b>)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>青<rt>あお|せい</rt></ruby>", "blue"],
+        ["<ruby>竜<rt>りゅう|たつ</rt></ruby>", "dragon"],
+        ["<ruby>刀<rt>とう|かたな</rt></ruby>", "knife; sword"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
     }
   },
   {
