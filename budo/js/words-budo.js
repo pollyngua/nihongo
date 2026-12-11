@@ -1331,6 +1331,8 @@ window.WORDS = [
       note: "basic terms",
       kanjiBreakdown: [
         ["<ruby>自<rt>じ</rt>由<rt>ゆう</rt></ruby>", "freedom"],
+        ["<ruby>自<rt>じ</rt></ruby>", "oneself; self-", "moreDetail"],
+        ["<ruby>由<rt>よし</rt></ruby>", "reason", "moreDetail"],
         ["<ruby>組<rt>く</rt>み<rt></rt>手<rt>て</rt></ruby>", "sparring"],
         ["<ruby>組<rt>く</rt>む</ruby>", "to join; to assemble", "moreDetail"],
         ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"]
@@ -1961,6 +1963,8 @@ window.WORDS = [
       note: "basic terms",
       kanjiBreakdown: [
         ["<ruby>得<rt>とく</rt>意<rt>い</rt></ruby>", "one’s strong point/specialty"],
+        ["<ruby>得<rt>え</rt>る</ruby>", "to acquire; to gain", "moreDetail"],
+        ["<ruby>意<rt>い</rt></ruby>", "thoughts; meaning", "moreDetail"],
         ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
       ],
       source: "japanese with lily|https://www.youtube.com/watch?v=6-fMxG62kiY"
@@ -2004,7 +2008,7 @@ window.WORDS = [
     english: {
       romaji: "unsoku",
       main: "footwork",
-      note: "basic terms",
+      note: "basic terms; unsoku",
       kanjiBreakdown: [
         ["<ruby>運<rt>うん|はこ</rt></ruby>", "to carry"],
         ["<ruby>運<rt>はこ</rt>ぶ</ruby>", "to carry", "moreDetail"],
@@ -3126,6 +3130,356 @@ window.WORDS = [
         ["<ruby>刀<rt>とう|かたな</rt></ruby>", "knife; sword"]
       ],
       source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+    }
+  },
+  {
+    kanji: "四股立ち",
+    kana: "しこだち",
+    japanese: "<ruby>四<rt>し</rt>股<rt>こ</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "shiko dachi",
+      main: "square stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>四<rt>し|よん</rt></ruby>", "4"],
+        ["<ruby>股<rt>こ|また</rt></ruby>", "groin; thigh"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag, japanese with lily|https://www.youtube.com/watch?v=slJiLdxPNHg"
+    }
+  },
+  {
+    kanji: "絞め技",
+    kana: "しめわざ",
+    japanese: "<ruby>絞<rt>し</rt>め<rt></rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "shime waza",
+      main: "chocking techniques <i>(part of <b>ne waza</b>)</i>",
+      note: "techniques; judo",
+      kanjiBreakdown: [
+        ["<ruby>絞<rt>し</rt>める</ruby>", "to strangle"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=zsfDkp-nsV4"
+    }
+  },
+  {
+    kanji: "自然体",
+    kana: "しぜんたい",
+    japanese: "<ruby>自<rt>し</rt>然<rt>ぜん</rt>体<rt>たい</rt></ruby>",
+    english: {
+      romaji: "shizentai",
+      main: "natural stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>自<rt>じ</rt></ruby>", "oneself; self-"],
+        ["<ruby>然<rt>ぜん</rt></ruby>", "thus; -like"],
+        ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "手刀受け",
+    kana: "しゅとううけ",
+    japanese: "<ruby>手<rt>しゅ</rt>刀<rt>とう</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "shutō uke",
+      main: "knife hand block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
+        ["<ruby>刀<rt>とう|かたな</rt></ruby>", "knife; sword"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "添え突き",
+    kana: "そえづき",
+    japanese: "<ruby>添<rt>そ</rt>え<rt></rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "soe zuki",
+      main: "<a href='https://youtu.be/YbNNXeGhRY0?si=baQImbLdYyxE5njw&t=462'>supported punch</a>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>添<rt>そ</rt>える</ruby>", "to add to as support"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "外受け",
+    kana: "そとうけ",
+    japanese: "<ruby>外<rt>そと</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "soto uke",
+      main: "outside block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>外<rt>そと|がい</rt></ruby>", "outside"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+    }
+  },
+  {
+    kanji: "摺り足",
+    kana: "すりあし",
+    japanese: "<ruby>摺<rt>す</rt>り<rt></rt>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "suri ashi",
+      main: "sliding foot; the base of all <b>unsoku</b>; all <b>unsoku</b> are <b>suri ashi</b>",
+      note: "techniques; unsoku",
+      kanjiBreakdown: [
+        ["<ruby>摺<rt>す</rt>り<rt></rt>足<rt>あし</rt></ruby>", "sliding feet"],
+        ["<ruby>摺<rt>す</rt>る</ruby>", "to print", "moreDetail"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo, japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM"
+    }
+  },
+  {
+    kanji: "立ち技",
+    kana: "たちわざ",
+    japanese: "<ruby>立<rt>た</rt>ち<rt></rt>技<rt>わざ</rt></ruby>",
+    english: {
+      romaji: "tachi waza",
+      main: "standing techniques",
+      note: "techniques; judo",
+      kanjiBreakdown: [
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"],
+        ["<ruby>技<rt>ぎ|わざ</rt></ruby>", "technique (narrow sense)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=zsfDkp-nsV4"
+    }
+  },
+  {
+    kanji: "底掌打ち",
+    kana: "ていしょううち",
+    japanese: "<ruby>底<rt>てい</rt>掌<rt>しょう</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "teishō uchi",
+      main: "palm heel strike",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>底<rt>てい|そこ</rt></ruby>", "bottom"],
+        ["<ruby>掌<rt>しょう</rt></ruby>", "palm"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "手首巻落とし受け",
+    kana: "てくびまきおとしうけ",
+    japanese: "<ruby>手<rt>て</rt>首<rt>くび</rt>巻<rt>まき</rt>落<rt>お</rt>とし<rt></rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "tekubi makiotoshi uke",
+      main: "wrist curling falling block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>手<rt>て</rt>首<rt>くび</rt></ruby>", "wrist"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"],
+        ["<ruby>首<rt>くび</rt></ruby>", "neck", "moreDetail"],
+        ["<ruby>巻<rt>まき</rt></ruby>", "roll"],
+        ["<ruby>落<rt>お</rt>とす</ruby>", "to drop"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "scott langley|https://www.youtube.com/watch?v=2ijrYQcU6BI, katastepbystep.com|https://katastepbystep.com/complete-technique-list/"
+    }
+  },
+  {
+    kanji: "鉄槌打ち",
+    kana: "てっついうち",
+    japanese: "<ruby>鉄<rt>てっ</rt>槌<rt>つい</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "tettsui uchi",
+      main: "hammer fist strike <i>(also <b>kentsui</b>, <b>tetsui</b>—same meaning)</i>",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>鉄<rt>てっ</rt></ruby>", "iron"],
+        ["<ruby>槌<rt>つい</rt></ruby>", "hammer"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "飛び蹴り",
+    kana: "とびげり",
+    japanese: "<ruby>飛<rt>と</rt>び<rt></rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "tobi geri",
+      main: "flying/jumping kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>飛<rt>と</rt>び</ruby>", "flying; leaping"],
+        ["<ruby>飛<rt>と</rt>ぶ</ruby>", "to fly; to jump", "moreDetail"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "継ぎ足",
+    kana: "つぎあし",
+    japanese: "<ruby>継<rt>つ</rt>ぎ<rt></rt>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "tsugi ashi",
+      main: "following foot <i>(first moves the foot farthest from the direction of movement, i.e. first distance between feet closes)</i>",
+      note: "techniques; unsoku",
+      kanjiBreakdown: [
+        ["<ruby><rt></rt></ruby>", ""],
+        ["<ruby>継<rt>つ</rt>ぐ</ruby>", "to succeed; to follow"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo, japanese with lily|https://www.youtube.com/watch?v=icIKgtD9KPs"
+    }
+  },
+  {
+    kanji: "内受け",
+    kana: "うちうけ",
+    japanese: "<ruby>内<rt>うち</rt>受<rt>う</rt>け</ruby>",
+    english: {
+      romaji: "uchi uke",
+      main: "inside block",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>内<rt>うち|ない</rt></ruby>", "inside"],
+        ["<ruby>受<rt>う</rt>ける</ruby>", "to receive"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A_XqPEzCsJE"
+    }
+  },
+  {
+    kanji: "裏回し蹴り",
+    kana: "うらまわしげり",
+    japanese: "<ruby>裏<rt>うら</rt>回<rt>まわ</rt>し<rt></rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "ura mawashi geri",
+      main: "hook kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>裏<rt>うら</rt></ruby>", "back; reverse"],
+        ["<ruby>回<rt>まわ</rt>す</ruby>", "to turn (tr.)"],
+        ["<ruby>回<rt>まわ</rt>る</ruby>", "to turn (intr.)", "moreDetail"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "裏拳打ち",
+    kana: "うらけんうち",
+    japanese: "<ruby>裏<rt>うら</rt>拳<rt>けん</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "uraken uchi",
+      main: "back fist strike",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>裏<rt>うら</rt></ruby>", "back; reverse"],
+        ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+    }
+  },
+  {
+    kanji: "後ろ蹴り",
+    kana: "うしろげり",
+    japanese: "<ruby>後<rt>うし</rt>ろ<rt></rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "ushiro geri",
+      main: "back kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "山突き",
+    kana: "やまづき",
+    japanese: "<ruby>山<rt>やま</rt>突<rt>づ</rt>き</ruby>",
+    english: {
+      romaji: "yama zuki",
+      main: "mountain punch",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>山<rt>やま</rt></ruby>", "mountain"],
+        ["<ruby>突<rt>つ</rt>き</ruby>", "thrust; punch"],
+        ["<ruby>突<rt>つ</rt>く</ruby>", "to strike", "moreDetail"]
+      ],
+      source: "https://www.youtube.com/watch?v=US2ZOtrmmM8"
+    }
+  },
+  {
+    kanji: "用意",
+    kana: "ようい",
+    japanese: "<ruby>用<rt>よう</rt>意<rt>い</rt></ruby>",
+    english: {
+      romaji: "yōi",
+      main: "ready stance; preparation <i>(more concrete than <b>junbi</b>)</i>",
+      note: "techniques; commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>用<rt>よう</rt>意<rt>い</rt></ruby>", "preparation"],
+        ["<ruby>用<rt>よう</rt></ruby>", "task; purpose", "moreDetail"],
+        ["<ruby>意<rt>い</rt></ruby>", "thoughts; meaning", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
+    }
+  },
+  {
+    kanji: "横蹴り",
+    kana: "よこげり",
+    japanese: "<ruby>横<rt>よこ</rt>蹴<rt>げ</rt>り</ruby>",
+    english: {
+      romaji: "yoko geri",
+      main: "side kick",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>横<rt>よこ</rt></ruby>", "horizontal; side-"],
+        ["<ruby>蹴<rt>け</rt>る</ruby>", "to kick"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=Ry4MHAtOncI"
+    }
+  },
+  {
+    kanji: "寄り足",
+    kana: "よりあし",
+    japanese: "<ruby>寄<rt>よ</rt>り<rt></rt>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "yori ashi",
+      main: "sliding foot <i>(<b>okuri ashi</b> in <b>kendō</b> & <b>aikidō</b>) (first moves the foot closest to the direction of movement, i.e. first distance between feet widens)</i>",
+      note: "techniques; unsoku",
+      kanjiBreakdown: [
+        ["<ruby>寄<rt>よ</rt>る</ruby>", "to approach"],
+        ["<ruby>送<rt>おく</rt>る</ruby>", "to send", "moreDetail"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=FOnKGeGtszo, japanese with lily|https://www.youtube.com/watch?v=9Zw75ptnPyQ"
+    }
+  },
+  {
+    kanji: "前屈立ち",
+    kana: "ぜんくつだち",
+    japanese: "<ruby>前<rt>ぜん</rt>屈<rt>くつ</rt>立<rt>だ</rt>ち</ruby>",
+    english: {
+      romaji: "zenkutsu dachi",
+      main: "front stance",
+      note: "techniques",
+      kanjiBreakdown: [
+        ["<ruby>前<rt>まえ|ぜん</rt></ruby>", "(in) front"],
+        ["<ruby>屈<rt>くっ</rt>する</ruby>", "to bend (tr.)"],
+        ["<ruby>立<rt>た</rt>つ</ruby>", "to stand (up)"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=CyYDfoWY5Ag"
     }
   },
   {
