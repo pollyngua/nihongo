@@ -3483,13 +3483,114 @@ window.WORDS = [
     }
   },
   {
+    kanji: "顎",
+    kana: "あご",
+    japanese: "<ruby>顎<rt>あご</rt></ruby>",
+    english: {
+      romaji: "ago",
+      main: "jaw; chin",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>顎<rt>あご</rt></ruby>", "jaw; chin"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk, japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "足",
+    kana: "あし",
+    japanese: "<ruby>足<rt>あし</rt></ruby>",
+    english: {
+      romaji: "ashi",
+      main: "leg; foot",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk, japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "足の甲",
+    kana: "あしのこう",
+    japanese: "<ruby>足<rt>あし</rt>の<rt></rt>甲<rt>こう</rt></ruby>",
+    english: {
+      romaji: "ashi no kō",
+      main: "instep; top of the foot <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>甲<rt>こう</rt></ruby>", "instep"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "足の裏",
+    kana: "あしのうら",
+    japanese: "<ruby>足<rt>あし</rt>の<rt></rt>裏<rt>うら</rt></ruby>",
+    english: {
+      romaji: "ashi no ura",
+      main: "sole of the foot <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>裏<rt>うら</rt></ruby>", "back; reverse"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "足首",
+    kana: "あしくび",
+    japanese: "<ruby>足<rt>あし</rt>首<rt>くび</rt></ruby>",
+    english: {
+      romaji: "ashikubi",
+      main: "ankle",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>首<rt>くび</rt></ruby>", "neck"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=9Zw75ptnPyQ, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "頭",
+    kana: "あたま",
+    japanese: "<ruby>頭<rt>あたま</rt></ruby>",
+    english: {
+      romaji: "atama",
+      main: "head",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>頭<rt>あたま</rt></ruby>", "head"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=NoZpQnlB0Ts"
+    }
+  },
+  {
+    kanji: "拇指",
+    kana: "ぼし",
+    japanese: "<ruby>拇<rt>ぼ</rt>指<rt>し</rt></ruby>",
+    english: {
+      romaji: "boshi",
+      main: "thumb",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"]
+      ]
+    }
+  },
+  {
     kanji: "",
     kana: "",
     japanese: "<ruby></ruby>",
     english: {
       romaji: "",
       main: "",
-      note: "techniques",
+      note: "anatomy",
       kanjiBreakdown: [
         ["<ruby><rt></rt></ruby>", ""],
         ["<ruby><rt></rt></ruby>", ""],
