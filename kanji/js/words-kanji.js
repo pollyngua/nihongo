@@ -3344,5 +3344,18 @@ window.WORDS = [
       trans: "memorization"
     }
     ]
+  },
+  {
+    kanji: "校",
+    kana: "コウ、キョウ",
+    english: "exam, school, printing, proof, correction",
+    note: "JLPT N5",
+    parts: "radical: <b>木</b> (tree, wood)",
+    examples: [
+    {
+      word: "<ruby>学<rt>がっ</rt><b>校</b><rt><b>こう</b></rt></ruby>",
+      trans: "school"
+    }
+    ]
   }
 ];
