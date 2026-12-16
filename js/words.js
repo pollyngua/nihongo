@@ -1909,7 +1909,9 @@ window.WORDS = [
     english: { main: "after; later​", note: "noun; JLPT N3", example: "かじの<b>あと</b>、ねます (after chores, i sleep)" }
   },
   {
+    kanji: "学校",
     kana: "がっこう",
+    japanese: "<ruby>学<rt>がっ</rt>校<rt>こう</rt></ruby>",
     english: { main: "school", note: "noun; JLPT N5" },
     audio: "school"
   },
@@ -3218,7 +3220,7 @@ window.WORDS = [
   },
   {
     kana: "まで",
-    english: { main: "until <i>(a time)</i>; to <i>(time, place, extent)</i>", note: "particle", example: "えき<b>まで</b>バスにのります (i take the bus to the station)" }
+    english: { main: "<i>1.</i> until <i>(a time)</i>; till; to; up to; <i>2.</i> to <i>(a place or person)</i>; as far as", note: "particle", example: "(1) えき<b>まで</b>バスにのります (i take the bus to the station);<br>(2) <ruby>学<rt>がっ</rt>校<rt>こう</rt></ruby><b>まで</b>とてもとおいです (the school is very far away)" }
   },
   {
     kana: "ミーティング",
@@ -5229,5 +5231,16 @@ window.WORDS = [
     kana: "にがつ",
     japanese: "<ruby>二<rt>に</rt>月<rt>がつ</rt></ruby>",
     english: { main: "February", note: "noun" }
+  },
+  {
+    kanji: "三月",
+    kana: "さんがつ",
+    japanese: "<ruby>三<rt>さん</rt>月<rt>がつ</rt></ruby>",
+    english: { main: "March", note: "noun" }
+  },
+  {
+    kana: "きたない",
+    english: { main: "dirty", note: "i-adjective; JLPT N5" },
+    audio: "dirty"
   }
 ];
