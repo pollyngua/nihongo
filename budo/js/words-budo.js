@@ -3584,6 +3584,228 @@ window.WORDS = [
     }
   },
   {
+    kanji: "拇趾",
+    kana: "ぼし",
+    japanese: "<ruby>拇<rt>ぼ</rt>趾<rt>し</rt></ruby>",
+    english: {
+      romaji: "boshi",
+      main: "big toe",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
+        ["<ruby>趾<rt>し</rt></ruby>", "footprint"]
+      ]
+    }
+  },
+  {
+    kanji: "拇指球",
+    kana: "ぼしきゅう",
+    japanese: "<ruby>拇<rt>ぼ</rt>指<rt>し</rt>球<rt>きゅう</rt></ruby>",
+    english: {
+      romaji: "boshikyū",
+      main: "ball of the thumb; ball of the hand <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"],
+        ["<ruby>球<rt>きゅう</rt></ruby>", "sphere; ball"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=MxmaIFji55g, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "拇趾球",
+    kana: "ぼしきゅう",
+    japanese: "<ruby>拇<rt>ぼ</rt>趾<rt>し</rt>球<rt>きゅう</rt></ruby>",
+    english: {
+      romaji: "boshikyū",
+      main: "ball of the big toe; ball of the foot <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
+        ["<ruby>趾<rt>し</rt></ruby>", "footprint"],
+        ["<ruby>球<rt>きゅう</rt></ruby>", "sphere; ball"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=MxmaIFji55g, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "大腿",
+    kana: "だいたい",
+    japanese: "<ruby>大<rt>だい</rt>腿<rt>たい</rt></ruby>",
+    english: {
+      romaji: "daitai",
+      main: "upper leg",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>大<rt>だい</rt></ruby>", "big; major"],
+        ["<ruby>腿<rt>たい|もも</rt></ruby>", "thigh"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "腹筋",
+    kana: "ふっきん",
+    japanese: "<ruby>腹<rt>ふっ</rt>筋<rt>きん</rt></ruby>",
+    english: {
+      romaji: "fukkin",
+      main: "abdominal muscles",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>腹<rt>ふく|ふっ|はら</rt></ruby>", "abdomen"],
+        ["<ruby>筋<rt>きん</rt></ruby>", "muscle"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=7skCXqj_n90"
+    }
+  },
+  {
+    kanji: "腹部",
+    kana: "ふくぶ",
+    japanese: "<ruby>腹<rt>ふく</rt>部<rt>ぶ</rt></ruby>",
+    english: {
+      romaji: "fukubu",
+      main: "abdomen",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>腹<rt>ふく|ふっ|はら</rt></ruby>", "abdomen"],
+        ["<ruby>部<rt>ぶ</rt></ruby>", "part; area"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=7skCXqj_n90"
+    }
+  },
+  {
+    kanji: "脹脛",
+    kana: "ふくらはぎ",
+    japanese: "<ruby>脹<rt>ふくら</rt>脛<rt>はぎ</rt></ruby>",
+    english: {
+      romaji: "fukurahagi",
+      main: "calf",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>脹<rt>ふくら</rt></ruby>", "bulge"],
+        ["<ruby>脛<rt>はぎ|すね</rt></ruby>", "shin"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "太もも",
+    kana: "ふともも",
+    japanese: "<ruby>太<rt>ふと</rt>もも</ruby>",
+    english: {
+      romaji: "futomomo",
+      main: "thigh",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>太<rt>ふと</rt>もも</ruby>", "thigh"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "崩し",
+    kana: "くずし",
+    japanese: "<ruby>崩<rt>くず</rt>し</ruby>",
+    english: {
+      romaji: "kuzushi",
+      main: "unbalancing the opponent",
+      note: "basic terms; techniques",
+      kanjiBreakdown: [
+        ["<ruby>崩<rt>くず</rt>す</ruby>", "to disturb; to throw off balance"]
+      ]
+    }
+  },
+  {
+    kanji: "外腕",
+    kana: "がいわん",
+    japanese: "<ruby>外<rt>がい</rt>腕<rt>わん</rt></ruby>",
+    english: {
+      romaji: "gaiwan",
+      main: "outside <i>(pinky side)</i> part of the forearm <i>(karate term) (synonym to <b>omote ude</b>)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>外<rt>そと|がい</rt></ruby>", "outside"],
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "背足",
+    kana: "はいそく",
+    japanese: "<ruby>背<rt>はい</rt>足<rt>そく</rt></ruby>",
+    english: {
+      romaji: "haisoku",
+      main: "top of the foot when the foot is in plantar flexion <i>(karate term)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>背<rt>はい|せ</rt></ruby>", "back"],
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "背腕",
+    kana: "はいわん",
+    japanese: "<ruby>背<rt>はい</rt>腕<rt>わん</rt></ruby>",
+    english: {
+      romaji: "haiwan",
+      main: "upper part of the forearm <i>(karate term)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>背<rt>はい|せ</rt></ruby>", "back"],
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "腹",
+    kana: "はら",
+    japanese: "<ruby>腹<rt>はら</rt></ruby>",
+    english: {
+      romaji: "hara",
+      main: "abdomen",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>腹<rt>ふく|ふっ|はら</rt></ruby>", "abdomen"]
+      ]
+    }
+  },
+  {
+    kanji: "肘",
+    kana: "ひじ",
+    japanese: "<ruby>肘<rt>ひじ</rt></ruby>",
+    english: {
+      romaji: "hiji",
+      main: "elbow",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>肘<rt>ひじ</rt></ruby>", "elbow"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE, japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "人差し指",
+    kana: "ひとさしゆび",
+    japanese: "<ruby>人<rt>ひと</rt>差<rt>さ</rt>し<rt></rt>指<rt>ゆび</rt></ruby>",
+    english: {
+      romaji: "hitosashi yubi",
+      main: "index finger; second toe",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>人<rt>ひと</rt>差<rt>さ</rt>し<rt></rt>指<rt>ゆび</rt></ruby>", "index finger"],
+        ["<ruby>人<rt>にん|ひと</rt></ruby>", "person", "moreDetail"],
+        ["<ruby>差<rt>さ</rt>す</ruby>", "to extend one's arm straight ahead", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
     kanji: "",
     kana: "",
     japanese: "<ruby></ruby>",
