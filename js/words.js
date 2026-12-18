@@ -4065,7 +4065,7 @@ window.WORDS = [
   },
   {
     kana: "となり",
-    english: { main: "next (to); adjoining; adjacent", note: "noun; JLPT N5", example: "ロビーの<b>となり</b>でまちます (i'll wait next to the lobby)" },
+    english: { main: "next (to); adjoining; adjacent", note: "noun; JLPT N5", example: "ロビーの<b>となり</b>でまちます (i'll wait next to the lobby);<br><b>となり</b>の<ruby>人<rt>ひと</rt></ruby>はうるさいです (the person next door is noisy)" },
     audio: "next-to"
   },
   {
@@ -4713,8 +4713,9 @@ window.WORDS = [
     english: { main: "button", note: "noun; JLPT N5" }
   },
   {
-    // kanji: "窓",
+    kanji: "窓",
     kana: "まど",
+    japanese: "<ruby>窓<rt>まど</rt></ruby>",
     english: { main: "window", note: "noun; JLPT N5" },
     audio: "window"
   },
@@ -5266,7 +5267,29 @@ window.WORDS = [
   },
   {
     kana: "このあたり",
-    english: { main: "this area; around here", note: "expression; noun", example: "<b>このあたり</b>はしずかですか (is it quiet around here?)" },
+    english: { main: "this area; around here", note: "expression; noun", example: "<b>このあたり</b>はしずかですか (is it quiet around here?);<br><b>このあたり</b>の<ruby>人<rt>ひと</rt></ruby>はとてもしんせつです (people around here are very kind)" },
     audio: "this-area-around-here"
+  },
+  {
+    kana: "クローゼット",
+    english: { main: "closet", note: "noun" }
+  },
+  {
+    kana: "ドア",
+    english: { main: "door", note: "noun; JLPT N5" }
+  },
+  {
+    kanji: "大家",
+    kana: "おおや",
+    japanese: "<ruby>大<rt>おお</rt>家<rt>や</rt></ruby>",
+    english: { main: "landlord; landlady", note: "noun; JLPT N3" },
+    audio: "landlord-landlady"
+  },
+  {
+    // kanji: "親切",
+    kana: "しんせつ",
+    // japanese: "<ruby>親<rt>しん</rt>切<rt>せつ</rt></ruby>",
+    english: { main: "kind; gentle; nice", note: "na-adjective; noun; JLPT N4" },
+    audio: "kind-gentle-nice"
   }
 ];
