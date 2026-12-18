@@ -3357,5 +3357,60 @@ window.WORDS = [
       trans: "school"
     }
     ]
+  },
+  {
+    kanji: "図",
+    kana: "え、はか、ズ、ト",
+    english: "map, drawing, plan, extraordinary, audacious",
+    note: "JLPT N4",
+    parts: "radical: <b>囗</b> (enclosure)",
+    examples: [
+    {
+      word: "<ruby><b>図</b><rt><b>と</b></rt>書<rt>しょ</rt>館<rt>かん</rt></ruby>",
+      trans: "library"
+    },
+    {
+      word: "<ruby>地<rt>ち</rt><b>図</b><rt><b>ず</b></rt></ruby>",
+      trans: "map"
+    }
+    ]
+  },
+  {
+    kanji: "館",
+    kana: "やかた、たて、カン",
+    english: "building, mansion, large building, palace",
+    note: "JLPT N4",
+    parts: "radical: <b>食</b> (飠) (eat, food)",
+    examples: [
+    {
+      word: "<ruby>図<rt>と</rt>書<rt>しょ</rt><b>館</b><rt><b>かん</b></rt></ruby>",
+      trans: "library"
+    },
+    {
+      word: "<ruby>映<rt>えい</rt>画<rt>が</rt><b>館</b><rt><b>かん</b></rt></ruby>",
+      trans: "movie theater"
+    },
+    {
+      word: "<ruby>旅<rt>りょ</rt><b>館</b><rt><b>かん</b></rt></ruby>",
+      trans: "ryokan"
+    },
+    {
+      word: "<ruby>松<rt>しょう</rt>涛<rt>とう</rt><b>館</b><rt><b>かん</b></rt></ruby>",
+      trans: "shotokan"
+    }
+    ]
+  },
+  {
+    kanji: "北",
+    kana: "きた、ホク",
+    english: "north",
+    note: "JLPT N5",
+    parts: "radical: <b>匕</b> (spoon, ladle)",
+    examples: [
+    {
+      word: "<ruby><b>北</b><rt><b>きた</b></rt></ruby>",
+      trans: "north"
+    }
+    ]
   }
 ];
