@@ -1416,6 +1416,10 @@ window.WORDS = [
     {
       word: "<ruby><b>家</b><rt><b>か</b></rt>事<rt>じ</rt></ruby>",
       trans: "housework"
+    },
+    {
+      word: "<ruby><ruby>大<rt>おお</rt><b>家</b><rt><b>や</b></rt></ruby></ruby>",
+      trans: "landlord"
     }
     ]
   },
@@ -3410,6 +3414,19 @@ window.WORDS = [
     {
       word: "<ruby><b>北</b><rt><b>きた</b></rt></ruby>",
       trans: "north"
+    }
+    ]
+  },
+  {
+    kanji: "窓",
+    kana: "まど、てんまど、けむだし、ソウ、ス",
+    english: "window, pane",
+    note: "JLPT N3",
+    parts: "radical: <b>穴</b> (cave, hollow, hidden)",
+    examples: [
+    {
+      word: "<ruby><b>窓</b><rt><b>まど</b></rt></ruby>",
+      trans: "window"
     }
     ]
   }
