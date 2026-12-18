@@ -3806,6 +3806,166 @@ window.WORDS = [
     }
   },
   {
+    kanji: "膝",
+    kana: "ひざ",
+    japanese: "<ruby>膝<rt>ひざ</rt></ruby>",
+    english: {
+      romaji: "hiza",
+      main: "knee",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>膝<rt>ひざ</rt></ruby>", "knee"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "上腕",
+    kana: "じょうわん",
+    japanese: "<ruby>上<rt>じょう</rt>腕<rt>わん</rt></ruby>",
+    english: {
+      romaji: "jōwan",
+      main: "upper arm",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>上<rt>じょう|うえ|あ</rt></ruby>", "upper; above"],
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"],
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "踵",
+    kana: "かかと",
+    japanese: "<ruby>踵<rt>かかと</rt></ruby>",
+    english: {
+      romaji: "kakato",
+      main: "heel",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>踵<rt>かかと</rt></ruby>", "heel"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "関節",
+    kana: "かんせつ",
+    japanese: "<ruby>関<rt>かん</rt>節<rt>せつ</rt></ruby>",
+    english: {
+      romaji: "kansetsu",
+      main: "joint",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>関<rt>かん</rt>節<rt>せつ</rt></ruby>", "joint"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "",
+    kana: "",
+    japanese: "<ruby></ruby>",
+    english: {
+      romaji: "",
+      main: "",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby><rt></rt></ruby>", ""],
+        ["<ruby><rt></rt></ruby>", ""],
+        ["<ruby><rt></rt></ruby>", ""]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw"
+    }
+  },
+  {
+    kanji: "身体",
+    kana: "からだ",
+    japanese: "<ruby>身体<rt>からだ</rt></ruby>",
+    english: {
+      romaji: "karada",
+      main: "body <i>(more formal, human only. compare w/ <b>tai</b>)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>身体<rt>からだ|しんたい</rt></ruby>", "body"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw"
+    }
+  },
+  {
+    kanji: "肩",
+    kana: "かた",
+    japanese: "<ruby>肩<rt>かた</rt></ruby>",
+    english: {
+      romaji: "kata",
+      main: "shoulder",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>肩<rt>かた</rt></ruby>", "shoulder"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "下腿",
+    kana: "かたい",
+    japanese: "<ruby>下<rt>か</rt>腿<rt>たい</rt></ruby>",
+    english: {
+      romaji: "katai",
+      main: "lower leg",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>下<rt>げ|か|した</rt></ruby>", "lower; below"],
+        ["<ruby>腿<rt>たい|もも</rt></ruby>", "thigh"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "筋肉",
+    kana: "きんにく",
+    japanese: "<ruby>筋<rt>きん</rt>肉<rt>にく</rt></ruby>",
+    english: {
+      romaji: "kinniku",
+      main: "muscle",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>筋<rt>きん</rt>肉<rt>にく</rt></ruby>", "muscle"],
+        ["<ruby>肉<rt>にく</rt></ruby>", "meat; flesh", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "小指",
+    kana: "こゆび",
+    japanese: "<ruby>小<rt>こ</rt>指<rt>ゆび</rt></ruby>",
+    english: {
+      romaji: "ko yubi",
+      main: "pinky; fifth toe",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>小<rt>こ|しょう</rt></ruby>", "small; minor"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "拳",
+    kana: "こぶし",
+    japanese: "<ruby>拳<rt>こぶし/けん</rt></ruby>",
+    english: {
+      romaji: "kobushi/ken",
+      main: "fist <i>(<b>ken</b> when there’s another word before it)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
     kanji: "",
     kana: "",
     japanese: "<ruby></ruby>",
