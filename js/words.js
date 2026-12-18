@@ -5242,5 +5242,31 @@ window.WORDS = [
     kana: "きたない",
     english: { main: "dirty", note: "i-adjective; JLPT N5" },
     audio: "dirty"
+  },
+  {
+    kanji: "図書館",
+    kana: "としょかん",
+    japanese: "<ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby>",
+    english: { main: "library", note: "noun; JLPT N5" },
+    audio: "library"
+  },
+  {
+    // kanji: "安全",
+    kana: "あんぜん",
+    // japanese: "<ruby>安<rt>あん</rt>全<rt>ぜん</rt></ruby>",
+    english: { main: "safety; security", note: "noun; na-adjective; JLPT N4" },
+    audio: "safety-security"
+  },
+  {
+    kanji: "北",
+    kana: "きた",
+    japanese: "<ruby>北<rt>きた</rt></ruby>",
+    english: { main: "north", note: "noun; JLPT N5" },
+    audio: "north"
+  },
+  {
+    kana: "このあたり",
+    english: { main: "this area; around here", note: "expression; noun", example: "<b>このあたり</b>はしずかですか (is it quiet around here?)" },
+    audio: "this-area-around-here"
   }
 ];
