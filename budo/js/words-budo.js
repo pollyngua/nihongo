@@ -2148,8 +2148,9 @@ window.WORDS = [
       main: "thumb-knuckle fist <i>(thumb extended and pressed against the top of the fist; striking with the knuckle of the thumb)</i>",
       note: "techniques; anatomy",
       kanjiBreakdown: [
-        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
-        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"],
+        ["<ruby>拇<rt>ぼ</rt>指<rt>し</rt></ruby>", "thumb"],
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"],
         ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
       ],
       source: "japanese with lily|https://www.youtube.com/watch?v=p8xRZ9G_uFE"
@@ -3578,8 +3579,9 @@ window.WORDS = [
       main: "thumb",
       note: "anatomy",
       kanjiBreakdown: [
-        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
-        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"]
+        ["<ruby>拇<rt>ぼ</rt>指<rt>し</rt></ruby>", "thumb"],
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"]
       ]
     }
   },
@@ -3606,8 +3608,9 @@ window.WORDS = [
       main: "ball of the thumb; ball of the hand <i>(everyday japanese)</i>",
       note: "anatomy",
       kanjiBreakdown: [
-        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb"],
-        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"],
+        ["<ruby>拇<rt>ぼ</rt>指<rt>し</rt></ruby>", "thumb"],
+        ["<ruby>拇<rt>ぼ</rt></ruby>", "thumb", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"],
         ["<ruby>球<rt>きゅう</rt></ruby>", "sphere; ball"]
       ],
       source: "japanese with lily|https://www.youtube.com/watch?v=MxmaIFji55g, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
@@ -3945,8 +3948,9 @@ window.WORDS = [
       main: "pinky; fifth toe",
       note: "anatomy",
       kanjiBreakdown: [
-        ["<ruby>小<rt>こ|しょう</rt></ruby>", "small; minor"],
-        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe"]
+        ["<ruby>小<rt>こ</rt>指<rt>ゆび</rt></ruby>", "pinky; fifth toe"],
+        ["<ruby>小<rt>こ|しょう</rt></ruby>", "small; minor", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"]
       ],
       source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
     }
@@ -3963,6 +3967,157 @@ window.WORDS = [
         ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
       ],
       source: "japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "股関節",
+    kana: "こかんせつ",
+    japanese: "<ruby>股<rt>こ</rt>関<rt>かん</rt>節<rt>せつ</rt></ruby>",
+    english: {
+      romaji: "kokansetsu",
+      main: "hip joint",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>股<rt>こ|また</rt></ruby>", "groin; thigh"],
+        ["<ruby>関<rt>かん</rt>節<rt>せつ</rt></ruby>", "joint"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=9Zw75ptnPyQ, japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "虎趾",
+    kana: "こし",
+    japanese: "<ruby>虎<rt>こ</rt>趾<rt>し</rt></ruby>",
+    english: {
+      romaji: "koshi",
+      main: "ball of the foot <i>(karate term)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>虎<rt>こ</rt></ruby>", "tiger"],
+        ["<ruby>趾<rt>し</rt></ruby>", "footprint"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk, reddit.com|https://www.reddit.com/r/karate/comments/1o2cc8x/koshi_meaning/"
+    }
+  },
+  {
+    kanji: "腰",
+    kana: "こし",
+    japanese: "<ruby>腰<rt>こし</rt></ruby>",
+    english: {
+      romaji: "koshi",
+      main: "hip <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>腰<rt>こし</rt></ruby>", "lower back; waist; hips"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=nkhbge-mHbM, japanese with lily|https://www.youtube.com/watch?v=7skCXqj_n90"
+    }
+  },
+  {
+    kanji: "首",
+    kana: "くび",
+    japanese: "<ruby>首<rt>くび</rt></ruby>",
+    english: {
+      romaji: "kubi",
+      main: "neck",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>首<rt>くび</rt></ruby>", "neck"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=NoZpQnlB0Ts"
+    }
+  },
+  {
+    kanji: "薬指",
+    kana: "くすりゆび",
+    japanese: "<ruby>薬<rt>くすり</rt>指<rt>ゆび</rt></ruby>",
+    english: {
+      romaji: "kusuri yubi",
+      main: "ring finger; fourth toe",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>薬<rt>くすり</rt>指<rt>ゆび</rt></ruby>", "ring finger; fourth toe"],
+        ["<ruby>薬<rt>くすり</rt></ruby>", "medicine", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "内腕",
+    kana: "ないわん",
+    japanese: "<ruby>内<rt>ない</rt>腕<rt>わん</rt></ruby>",
+    english: {
+      romaji: "naiwan",
+      main: "inside <i>(thumb side)</i> part of the forearm <i>(karate term) (synonym is <b>ura ude</b>)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>内<rt>うち|ない</rt></ruby>", "inside"],
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "中指",
+    kana: "なかゆび",
+    japanese: "<ruby>中<rt>なか</rt>指<rt>ゆび</rt></ruby>",
+    english: {
+      romaji: "naka yubi",
+      main: "middle finger; third toe",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>中<rt>なか</rt>指<rt>ゆび</rt></ruby>", "middle finger; third toe"],
+        ["<ruby>中<rt>ちゅう|なか</rt></ruby>", "center; middle; inside", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "喉",
+    kana: "のど",
+    japanese: "<ruby>喉<rt>のど</rt></ruby>",
+    english: {
+      romaji: "nodo",
+      main: "throat",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>喉<rt>のど</rt></ruby>", "throat"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=NoZpQnlB0Ts"
+    }
+  },
+  {
+    kanji: "親指",
+    kana: "おやゆび",
+    japanese: "<ruby>親<rt>おや</rt>指<rt>ゆび</rt></ruby>",
+    english: {
+      romaji: "oya yubi",
+      main: "thumb; big toe",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>親<rt>おや</rt>指<rt>ゆび</rt></ruby>", "thumb; big toe"],
+        ["<ruby>親<rt>おや</rt></ruby>", "parent", "moreDetail"],
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "背中",
+    kana: "せなか",
+    japanese: "<ruby>背<rt>せ</rt>中<rt>なか</rt></ruby>",
+    english: {
+      romaji: "senaka",
+      main: "back <i>(of the body)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>背<rt>せ</rt>中<rt>なか</rt></ruby>", "back (of the body)"],
+        ["<ruby>背<rt>はい|せ</rt></ruby>", "back", "moreDetail"],
+        ["<ruby>中<rt>ちゅう|なか</rt></ruby>", "center; middle; inside", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=7skCXqj_n90"
     }
   },
   {
