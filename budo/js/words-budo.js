@@ -3866,22 +3866,6 @@ window.WORDS = [
     }
   },
   {
-    kanji: "",
-    kana: "",
-    japanese: "<ruby></ruby>",
-    english: {
-      romaji: "",
-      main: "",
-      note: "anatomy",
-      kanjiBreakdown: [
-        ["<ruby><rt></rt></ruby>", ""],
-        ["<ruby><rt></rt></ruby>", ""],
-        ["<ruby><rt></rt></ruby>", ""]
-      ],
-      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw"
-    }
-  },
-  {
     kanji: "身体",
     kana: "からだ",
     japanese: "<ruby>身体<rt>からだ</rt></ruby>",
@@ -4121,13 +4105,328 @@ window.WORDS = [
     }
   },
   {
+    kanji: "手腕",
+    kana: "しゅわん",
+    japanese: "<ruby>手<rt>しゅ</rt>腕<rt>わん</rt></ruby>",
+    english: {
+      romaji: "shuwan",
+      main: "lower (soft) part of the forearm",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "足刀",
+    kana: "そくとう",
+    japanese: "<ruby>足<rt>そく</rt>刀<rt>とう</rt></ruby>",
+    english: {
+      romaji: "sokutō",
+      main: "outer edge/blade of foot <i>(karate term)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>足<rt>あし|そく</rt></ruby>", "leg; foot"],
+        ["<ruby>刀<rt>とう|かたな</rt></ruby>", "knife; sword"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "脛",
+    kana: "すね",
+    japanese: "<ruby>脛<rt>すね</rt></ruby>",
+    english: {
+      romaji: "sune",
+      main: "shin",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>脛<rt>はぎ|すね</rt></ruby>", "shin"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=kc762L5w5XY"
+    }
+  },
+  {
+    kanji: "体",
+    kana: "たい",
+    japanese: "<ruby>体<rt>たい</rt></ruby>",
+    english: {
+      romaji: "tai",
+      main: "body <i>(more common/everyday, human or animal; compare w/ <b>karada</b>)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=d-BCXGas6Yw"
+    }
+  },
+  {
+    kanji: "体幹",
+    kana: "たいかん",
+    japanese: "<ruby>体<rt>たい</rt>幹<rt>かん</rt></ruby>",
+    english: {
+      romaji: "taikan",
+      main: "trunk of the body",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>体<rt>たい|からだ</rt></ruby>", "body"],
+        ["<ruby>幹<rt>かん</rt></ruby>", "trunk; main part"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=7skCXqj_n90"
+    }
+  },
+  {
+    kanji: "底掌",
+    kana: "ていしょう",
+    japanese: "<ruby>底<rt>てい</rt>掌<rt>しょう</rt></ruby>",
+    english: {
+      romaji: "teishō",
+      main: "palm heel",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>底<rt>てい|そこ</rt></ruby>", "bottom"],
+        ["<ruby>掌<rt>しょう</rt></ruby>", "palm"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8"
+    }
+  },
+  {
+    kanji: "手首",
+    kana: "てくび",
+    japanese: "<ruby>手<rt>て</rt>首<rt>くび</rt></ruby>",
+    english: {
+      romaji: "tekubi",
+      main: "wrist",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"],
+        ["<ruby>首<rt>くび</rt></ruby>", "neck"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo"
+    }
+  },
+  {
+    kanji: "手首の付け根",
+    kana: "てくびのつけね",
+    japanese: "<ruby>手<rt>て</rt>首<rt>くび</rt>の<rt></rt>付<rt>つ</rt>け<rt></rt>根<rt>ね</rt></ruby>",
+    english: {
+      romaji: "tekubi no tsukene",
+      main: "base of the wrist (palm heel)",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>手<rt>て</rt>首<rt>くび</rt></ruby>", "wrist"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand", "moreDetail"],
+        ["<ruby>首<rt>くび</rt></ruby>", "neck", "moreDetail"],
+        ["<ruby>付<rt>つ</rt>け<rt></rt>根<rt>ね</rt></ruby>", "base"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "土踏まず",
+    kana: "つちふまず",
+    japanese: "<ruby>土<rt>つち</rt>踏<rt>ふ</rt>まず</ruby>",
+    english: {
+      romaji: "tsuchi fumazu",
+      main: "arch of the foot <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>土<rt>つち</rt></ruby>", "ground"],
+        ["<ruby>踏<rt>ふ</rt>まず</ruby>", "not to step on"],
+        ["<ruby>踏<rt>ふ</rt>む</ruby>", "to step on", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "爪先",
+    kana: "つまさき",
+    japanese: "<ruby>爪<rt>つま</rt>先<rt>さき</rt></ruby>",
+    english: {
+      romaji: "tsumasaki",
+      main: "tips of the toes <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>爪<rt>つめ</rt></ruby>", "nail"],
+        ["<ruby>先<rt>せん</rt></ruby>", "before; first move"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "腕",
+    kana: "わん",
+    japanese: "<ruby>腕<rt>わん</rt></ruby>",
+    english: {
+      romaji: "ude",
+      main: "arm",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "裏拳",
+    kana: "うらけん",
+    japanese: "<ruby>裏<rt>うら</rt>拳<rt>けん</rt></ruby>",
+    english: {
+      romaji: "uraken",
+      main: "back fist",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>裏<rt>うら</rt></ruby>", "back; reverse"],
+        ["<ruby>拳<rt>けん|こぶし</rt></ruby>", "fist"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=2MkYQwDGsY8, japanese with lily|https://www.youtube.com/watch?v=BQ47Sn0KdGE"
+    }
+  },
+  {
+    kanji: "脇の下",
+    kana: "わきのした",
+    japanese: "<ruby>脇<rt>わき</rt>の<rt></rt>下<rt>した</rt></ruby>",
+    english: {
+      romaji: "wakinoshita",
+      main: "armpit",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>脇<rt>わき</rt></ruby>", "armpit"],
+        ["<ruby>下<rt>げ|か|した</rt></ruby>", "lower; below"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "腕手",
+    kana: "わんしゅ",
+    japanese: "<ruby>腕<rt>わん</rt>手<rt>しゅ</rt></ruby>",
+    english: {
+      romaji: "wanshu",
+      main: "forearm <i>(karate term)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"],
+        ["<ruby>手<rt>て|しゅ</rt></ruby>", "hand"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "指",
+    kana: "ゆび",
+    japanese: "<ruby>指<rt>ゆび</rt></ruby>",
+    english: {
+      romaji: "yubi",
+      main: "finger/toe",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>指<rt>し|ゆび</rt></ruby>", "finger; toe", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=YxwU6eV-1hk"
+    }
+  },
+  {
+    kanji: "前腕",
+    kana: "ぜんわん",
+    japanese: "<ruby>前<rt>ぜん</rt>腕<rt>わん</rt></ruby>",
+    english: {
+      romaji: "zenwan",
+      main: "forearm <i>(everyday japanese)</i>",
+      note: "anatomy",
+      kanjiBreakdown: [
+        ["<ruby>前<rt>まえ|ぜん</rt></ruby>", "(in) front"],
+        ["<ruby>腕<rt>わん|うで</rt></ruby>", "arm"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=A2qija6nsWo, japanese with lily|https://www.youtube.com/watch?v=cQUFz3KieTM"
+    }
+  },
+  {
+    kanji: "相打ち",
+    kana: "あいうち",
+    japanese: "<ruby>相<rt>あい</rt>打<rt>う</rt>ち</ruby>",
+    english: {
+      romaji: "ai uchi",
+      main: "simultaneous mutual striking",
+      note: "commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>相<rt>す|あい</rt></ruby>", "together; mutually"],
+        ["<ruby>打<rt>う</rt>つ</ruby>", "to strike; to hit"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=rcEgq0LanSg"
+    }
+  },
+  {
+    kanji: "後しばらく",
+    kana: "あとしばらく",
+    japanese: "<ruby>後<rt>あと</rt>しばらく</ruby>",
+    english: {
+      romaji: "ato shibaraku",
+      main: "a little more time left <i>(in karate usually 15/30 seconds)</i>",
+      note: "commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>後<rt>こう|うしろ|ご|あと</rt></ruby>", "back; after; later; [time] left"],
+        ["<ruby>しばらく</ruby>", "a while; moment"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=rcEgq0LanSg, https://www.youtube.com/watch?v=f9LJBZg_E0Y"
+    }
+  },
+  {
+    kanji: "注意",
+    kana: "ちゅうい",
+    japanese: "<ruby>注<rt>ちゅう</rt>意<rt>い</rt></ruby>",
+    english: {
+      romaji: "chūi",
+      main: "attention <i>(as in <b>hansoku-chūi</b>, warning of disqualification)</i>",
+      note: "commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>注<rt>ちゅう</rt>意<rt>い</rt></ruby>", "attention"],
+        ["<ruby>注<rt>そそ</rt>ぐ</ruby>", "to pour (into); to direct (toward)", "moreDetail"],
+        ["<ruby>意<rt>い</rt></ruby>", "thoughts; meaning", "moreDetail"]
+      ],
+      source: "japanese with lily|https://www.youtube.com/watch?v=rcEgq0LanSg"
+    }
+  },
+  {
+    kanji: "忠告",
+    kana: "ちゅうこく",
+    japanese: "<ruby>忠<rt>ちゅう</rt>告<rt>こく</rt></ruby>",
+    english: {
+      romaji: "chūkoku",
+      main: "first warning",
+      note: "commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>忠<rt>ちゅう</rt>告<rt>こく</rt></ruby>", "advice; warning"],
+        ["<ruby>忠<rt>ちゅう</rt></ruby>", "loyalty", "moreDetail"],
+        ["<ruby>告<rt>つ</rt>げる</ruby>", "to tell; to inform", "moreDetail"]
+      ],
+      source: "https://www.youtube.com/watch?v=YbNNXeGhRY0"
+    }
+  },
+  {
+    kanji: "副審",
+    kana: "ふくしん",
+    japanese: "<ruby>副<rt>ふく</rt>審<rt>しん</rt></ruby>",
+    english: {
+      romaji: "fukushin",
+      main: "assistant referee",
+      note: "commands, kumite",
+      kanjiBreakdown: [
+        ["<ruby>副<rt>ふく</rt>審<rt>しん</rt></ruby>", "assistant referee"]
+      ],
+      source: "https://www.youtube.com/watch?v=f9LJBZg_E0Y"
+    }
+  },
+  {
     kanji: "",
     kana: "",
     japanese: "<ruby></ruby>",
     english: {
       romaji: "",
       main: "",
-      note: "anatomy",
+      note: "commands, kumite",
       kanjiBreakdown: [
         ["<ruby><rt></rt></ruby>", ""],
         ["<ruby><rt></rt></ruby>", ""],
