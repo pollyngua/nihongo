@@ -5291,5 +5291,17 @@ window.WORDS = [
     // japanese: "<ruby>親<rt>しん</rt>切<rt>せつ</rt></ruby>",
     english: { main: "kind; gentle; nice", note: "na-adjective; noun; JLPT N4" },
     audio: "kind-gentle-nice"
+  },
+  {
+    kana: "やちん",
+    english: { main: "rent <i>(house, apartment, etc.)</i>", note: "noun; JLPT N3" },
+    audio: "rent"
+  },
+  {
+    kanji: "三日",
+    kana: "みっか",
+    japanese: "<ruby>三日<rt>みっか</rt></ruby>",
+    english: { main: "<i>1.</i> third day of the month; <i>2.</i> three days", note: "noun; JLPT N5" },
+    audio: "3rd-of-month"
   }
 ];
