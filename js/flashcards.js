@@ -268,7 +268,7 @@ function displayWord(word) {
     if (i > 0 && separators[i - 1]) {
       japaneseEl.appendChild(
         document.createTextNode(
-          separators[i - 1].replace(/ /g, "\u00A0")
+          "\u00A0" + separators[i - 1].replace(/ /g, "\u00A0")
         )
       );
     }

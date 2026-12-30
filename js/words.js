@@ -871,8 +871,10 @@ window.WORDS = [
     english: { main: "lovely", note: "na-adjective; JLPT N3" }
   },
   {
-    kana: "いい",
-    english: { main: "nice; fine", note: "i-adjective; JLPT N5" }
+    kanji: "良い",
+    kana: "いい | よい",
+    japanese: "<ruby>良<rt>い</rt>い</ruby> | <ruby>良<rt>よ</rt>い</ruby>",
+    english: { main: "nice; fine", note: "i-adjective; JLPT N5", example: "<b><ruby>良<rt>よ</rt>くない</ruby></b>です (it is not good)" }
   },
   {
     kana: "ちょっと",
@@ -4896,7 +4898,7 @@ window.WORDS = [
     kanji: "五日",
     kana: "いつか",
     japanese: "<ruby>五日<rt>いつか</rt></ruby>",
-    english: { main: "<i>1.</i> fifth day of the month; <i>2.</i> five days", note: "noun; JLPT N5", example: "<ruby>九月<rt>くがつ</rt></ruby><b><ruby>五日<rt>いつか</rt></ruby></b>はひまです (i'm free on september fifth)" },
+    english: { main: "<i>1.</i> fifth day of the month; <i>2.</i> five days", note: "noun; JLPT N5", example: "(1) <ruby>九月<rt>くがつ</rt></ruby><b><ruby>五日<rt>いつか</rt></ruby></b>はひまです (i'm free on september fifth)" },
     audio: "5th-of-month"
   },
   {
@@ -5303,5 +5305,28 @@ window.WORDS = [
     japanese: "<ruby>三日<rt>みっか</rt></ruby>",
     english: { main: "<i>1.</i> third day of the month; <i>2.</i> three days", note: "noun; JLPT N5" },
     audio: "3rd-of-month"
+  },
+  {
+    kanji: "辞める/辞めます",
+    kana: "やめる/やめます",
+    japanese: "<ruby>辞<rt>や</rt>める</ruby>/<ruby>辞<rt>や</rt>めます</ruby>",
+    english: { main: "to resign; to quit <i>(one's job, etc.)</i>", note: "verb (ichidan, tr.); JLPT N3" },
+    audio: "to-resign-to-quit,to-resign-to-quit-polite"
+  },
+  {
+    kanji: "遅く",
+    kana: "おそく",
+    japanese: "<ruby>遅<rt>おそ</rt>く</ruby>",
+    english: { main: "late", note: "adverb; noun", example: "<b><ruby>遅<rt>おそ</rt>く</ruby></b>までしごとします (i will work late)" },
+    audio: "late"
+  },
+  {
+    kana: "オフィス",
+    english: { main: "office", note: "noun; JLPT N3" }
+  },
+  {
+    kana: "こわれる/こわれます",
+    english: { main: "1. to be broken; to break; 2. to break (down); to stop working", note: "verb (ichidan, intr.); JLPT N4" },
+    audio: "to-be-boken-to-break,to-be-boken-to-break-polite"
   }
 ];
