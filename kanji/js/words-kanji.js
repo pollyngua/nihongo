@@ -3429,5 +3429,22 @@ window.WORDS = [
       trans: "window"
     }
     ]
+  },
+  {
+    kanji: "辞",
+    kana: "や、いな、ジ",
+    english: "resign, word, term, expression",
+    note: "JLPT N3",
+    parts: "radical: <b>辛</b> (bitter)",
+    examples: [
+    {
+      word: "<ruby><b>辞</b><rt><b>じ</b></rt>書<rt>しょ</rt></ruby>",
+      trans: "dictionary"
+    },
+    {
+      word: "<ruby><b>辞</b><rt><b>や</b></rt>める</ruby>",
+      trans: "to resign"
+    }
+    ]
   }
 ];
