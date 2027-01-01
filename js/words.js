@@ -748,7 +748,9 @@ window.WORDS = [
     english: { main: "breakfast", note: "noun; JLPT N5" }
   },
   {
+    kanji: "昼ご飯",
     kana: "ひるごはん",
+    japanese: "<ruby>昼<rt>ひる</rt>ご<rt></rt>飯<rt>はん</rt></ruby>",
     english: { main: "lunch", note: "noun; JLPT N5" }
   },
   {
@@ -772,7 +774,9 @@ window.WORDS = [
     english: { main: "to drink", note: "verb (godan, tr.); JLPT N5" }
   },
   {
+    kanji: "毎日",
     kana: "まいにち",
+    japanese: "<ruby>毎<rt>まい</rt>日<rt>にち</rt></ruby>",
     english: { main: "every day; daily", note: "noun; adverb; JLPT N5" }
   },
   {
@@ -5326,7 +5330,51 @@ window.WORDS = [
   },
   {
     kana: "こわれる/こわれます",
-    english: { main: "1. to be broken; to break; 2. to break (down); to stop working", note: "verb (ichidan, intr.); JLPT N4" },
+    english: { main: "<i>1.</i> to be broken; to break; <i>2.</i> to break (down); to stop working", note: "verb (ichidan, intr.); JLPT N4" },
     audio: "to-be-boken-to-break,to-be-boken-to-break-polite"
+  },
+  {
+    kana: "まじめ",
+    english: { main: "serious; hard-working", note: "na-adjective; noun; JLPT N3" },
+    audio: "serious-hard-working"
+  },
+  {
+    kanji: "怒る/怒ります",
+    kana: "おこる/おこります",
+    japanese: "<ruby>怒<rt>おこ</rt>る</ruby>/<ruby>怒<rt>おこ</rt>ります</ruby>",
+    english: { main: "to get angry", note: "verb (godan, intr.); JLPT N4" },
+    audio: "to-get-angry,to-get-angry-polite"
+  },
+  {
+    kana: "まずい",
+    english: { main: "bad(-tasting); unpleasant", note: "i-adjective; JLPT N5" },
+    audio: "bad-tasting"
+  },
+  {
+    kana: "インスタント",
+    english: { main: "instant <i>(e.g. coffee, ramen)</i>", note: "na-adjective; noun" }
+  },
+  {
+    kanji: "同じ",
+    kana: "おなじ",
+    japanese: "<ruby>同<rt>おな</rt>じ</ruby>",
+    english: { main: "same; identical; equal; alike; equivalent", note: "noun or verb acting prenominally; na-adjective; JLPT N5", example: "デザートはいつも<b><ruby>同<rt>おな</rt>じ</ruby></b>です (dessert is always the same)" },
+    audio: "same"
+  },
+  {
+    kana: "スキル",
+    english: { main: "skill", note: "noun" }
+  },
+  {
+    kanji: "別",
+    kana: "べつ",
+    japanese: "<ruby>別<rt>べつ</rt></ruby>",
+    english: { main: "separate; different; another", note: "noun; na-adjective; JLPT N4", example: "<b><ruby>別<rt>べつ</rt></ruby></b>のしごとをさがします (i'm going to look for a different job)" },
+    audio: "separate-different"
+  },
+  {
+    kana: "しょうかい",
+    english: { main: "introduction; referral", note: "noun; verb (suru, tr.); JLPT N4" },
+    audio: "introduction"
   }
 ];
