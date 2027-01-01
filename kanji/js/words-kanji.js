@@ -3446,5 +3446,82 @@ window.WORDS = [
       trans: "to resign"
     }
     ]
+  },
+  {
+    kanji: "怒",
+    kana: "いか、おこ、ド、ヌ",
+    english: "angry, be offended",
+    note: "JLPT N3",
+    parts: "radical: <b>心</b> (忄、⺗) (heart)",
+    examples: [
+    {
+      word: "<ruby><b>怒</b><rt><b>おこ</b></rt>る</ruby>",
+      trans: "to get angry"
+    }
+    ]
+  },
+  {
+    kanji: "昼",
+    kana: "ひる、チュウ",
+    english: "daytime, noon",
+    note: "JLPT N4",
+    parts: "radical: <b>日</b> (sun, day)",
+    examples: [
+    {
+      word: "<ruby><b>昼</b><rt><b>ひる</b></rt>ご<rt></rt>飯<rt>はん</rt></ruby>",
+      trans: "lunch"
+    }
+    ]
+  },
+  {
+    kanji: "飯",
+    kana: "めし、ハン",
+    english: "meal, boiled rice",
+    note: "JLPT N4",
+    parts: "radical: <b>食</b> (飠) (eat, food)",
+    examples: [
+    {
+      word: "<ruby>ご<rt></rt><b>飯</b><rt><b>はん</b></rt></ruby>",
+      trans: "cooked rice; meal"
+    }
+    ]
+  },
+  {
+    kanji: "同",
+    kana: "おな、ドウ",
+    english: "same, agree, equal",
+    note: "JLPT N4",
+    parts: "radical: <b>口</b> (品) (mouth, opening)",
+    examples: [
+    {
+      word: "<ruby><b>同</b><rt><b>おな</b></rt>じ</ruby>",
+      trans: "same"
+    },
+    {
+      word: "<ruby><b>同</b><rt><b>どう</b></rt>僚<rt>りょう</rt></ruby>",
+      trans: "coworker"
+    },
+    {
+      word: "<ruby><b>同</b><rt><b>どう</b></rt>輩<rt>はい</rt></ruby>",
+      trans: "one’s equal"
+    }
+    ]
+  },
+  {
+    kanji: "別",
+    kana: "わか、わ、ベツ",
+    english: "separate, branch off, diverge, fork, another, extra, specially",
+    note: "JLPT N4",
+    parts: "radical: <b>刀</b> (刂、⺉、⺈) (knife, sword)",
+    examples: [
+    {
+      word: "<ruby><b>別</b><rt><b>べつ</b></rt></ruby>",
+      trans: "separate; different"
+    },
+    {
+      word: "<ruby>別<rt>べつ</rt>物<rt>もの</rt></ruby>",
+      trans: "another thing; exception"
+    }
+    ]
   }
 ];
